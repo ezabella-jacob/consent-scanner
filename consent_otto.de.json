@@ -1,0 +1,202 @@
+{
+  "url": "https://www.otto.de",
+  "banner_found": true,
+  "cookies_before": 8,
+  "cookies_after": 27,
+  "third_party_before": 2,
+  "new_cookies": [
+    {
+      "name": "OptanonAlertBoxClosed",
+      "value": "2026-12-22T14:10:46.102Z",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1832508646,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "eupubconsent-v2",
+      "value": "CQvnmGQQvnmGQAcABBDEC-FwAP_gAELAAAYgIzQEgAIAAggBOAFAALAAZABOAC2AH6AQYBCAEWAKyAXUAxQCLwF5gL3AZABGYEZoAgAKABCAIvAjMAQEgCgAgABkAH4AxQC8x0AYAEAAMgA_AEWAMUAvMeABABQQgBAB-AMUTAAgAoJQAgDFALzKQBgAQAAyAD8ARYAxQC8yoAEAFAAA.f_wACFgAAAAA.IIzQEgAIAAggBOAFAALAAZABOAC2AH6AQYBCAEWAKyAXUAxQCLwF5gL3AZABGYAA",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1832508646,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "uws_storage",
+      "value": "%22cookie%22",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1798553446,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_prop_v7dwv104",
+      "value": "%22Nicht%20eingeloggt%22%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950446,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_prop_k9d2rbx5",
+      "value": "%22Unknown%22%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950446,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_prop_25947bqk",
+      "value": "%22Nein%22%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950446,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_prop_rtxhpyu8",
+      "value": "%22Nein%22%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950446,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_prop_0rq7s1un",
+      "value": "%22Nein%22%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950446,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_prop_8edd635i",
+      "value": "%22Legacy%22%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950446,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_session",
+      "value": "%7B%22sid%22%3A%2217979486467510118%22%2C%22start%22%3A1797948646750%2C%22count%22%3A1%2C%22referrer%22%3A%22%22%7D%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950447,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_story_ps27nqc1_step",
+      "value": "%7B%22step%22%3A1%7D%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950447,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_story_rxwlocay_step",
+      "value": "%7B%22step%22%3A1%7D%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950447,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_story_2ldktmm9_step",
+      "value": "%7B%22step%22%3A1%7D%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950447,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_story_20snwopl_step",
+      "value": "%7B%22step%22%3A1%7D%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950447,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_story_7lf9ers7_step",
+      "value": "%7B%22step%22%3A1%7D%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950447,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_story_qtgwl20x_step",
+      "value": "%7B%22step%22%3A1%7D%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950447,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_story_nj48y9k6_step",
+      "value": "%7B%22step%22%3A1%7D%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950447,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_visitor",
+      "value": "%7B%22vid%22%3A%22179794864675104303%22%2C%22start%22%3A1797948646750%2C%22count%22%3A1%7D%7C1805724647170",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1798553447,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uws_rate_comparators",
+      "value": "%7B%22global%22%3A31850404%2C%22j%22%3A68724759%7D%7Ct",
+      "domain": ".otto.de",
+      "path": "/",
+      "expires": 1797950447,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "new_third_party_domains": [
+    "verint-cdn.com"
+  ]
+}

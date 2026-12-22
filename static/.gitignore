@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+shots/
+audit/
+*.png
+!docs/*.png
+consent_*.json
+scan_before.json
+open-cookie-database.csv
+dataset.csv
+model.joblib

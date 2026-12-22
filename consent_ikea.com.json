@@ -1,0 +1,65 @@
+{
+  "url": "https://www.ikea.com",
+  "banner_found": true,
+  "cookies_before": 2,
+  "cookies_after": 7,
+  "new_cookies": [
+    {
+      "name": "interIkeaConsent",
+      "value": "v1.0",
+      "domain": "www.ikea.com",
+      "path": "/",
+      "expires": 1829394703,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "episod_id",
+      "value": "1797858703390.7b78b0c4",
+      "domain": ".ikea.com",
+      "path": "/",
+      "expires": 1831554703,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "episod_session_id",
+      "value": "1797858703391.c9e0c955.1.1797858703391",
+      "domain": ".ikea.com",
+      "path": "/",
+      "expires": 1831554703,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_S4EX53B760",
+      "value": "GS2.1.s1797858703$o1$g0$t1797858703$j60$l0$h1769612590",
+      "domain": ".ikea.com",
+      "path": "/",
+      "expires": 1832418703.881576,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.675290690.1797858704",
+      "domain": ".ikea.com",
+      "path": "/",
+      "expires": 1832418703.882124,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "new_third_party_domains": [
+    "google-analytics.com",
+    "googlesyndication.com",
+    "googletagmanager.com",
+    "sentry-cdn.com",
+    "sentry.io"
+  ]
+}

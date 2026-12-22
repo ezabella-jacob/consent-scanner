@@ -1,0 +1,2241 @@
+name,domain,label,retention,wildcard,retention_days
+cookiePreferences,,Functional,2 years,0,730.0
+td,www.googletagmanager.com,Analytics,session,0,0.0
+CookieConsent,,Functional,1 year,0,365.0
+CookieConsentBulkTicket,cookiebot.com (3rd party),Functional,1 year,0,365.0
+userlang,cookiebot.com (3rd party),Functional,1 year,1,365.0
+consentUUID,,Functional,1 year,0,365.0
+CrossConsent,,Functional,Session,0,0.0
+1.gif,,Functional,Session,0,0.0
+cb-currency,,Functional,Session,0,0.0
+CookieConsentBulkSetting-,,Functional,1 Year,1,365.0
+cookieconsent_variant,,Functional,1 year,0,365.0
+cookieconsent_system,,Functional,1 year,0,365.0
+cookieconsent_level,,Functional,1 year,0,365.0
+cookieconsent_seen,,Functional,1 year,0,365.0
+FPGSID,,Functional,Session,0,0.0
+_ga,,Analytics,2 years,0,730.0
+_gali,,Analytics,30 seconds,0,0.0003472222222222222
+_ga_,,Analytics,2 years,1,730.0
+_gid,,Analytics,24 hours,0,1.0
+_gat,,Analytics,1 minute,1,0.0006944444444444445
+_dc_gtm_,,Analytics,1 minute,1,0.0006944444444444445
+AMP_TOKEN,,Analytics,30 seconds till 1 year,0,0.0003472222222222222
+_gat_gtag_,,Analytics,1 hour,1,0.041666666666666664
+_gac_,,Marketing,90 days,1,90.0
+__utma,,Analytics,2 years after last activity,0,730.0
+__utmt,,Analytics,10 minutes,0,0.006944444444444445
+__utmb,,Analytics,30 minutes after last activity,0,0.020833333333333336
+__utmc,,Analytics,End of session (browser),0,0.0
+__utmz,,Analytics,6 months after last activity,0,180.0
+__utmv,google-analytics.com (3rd party) or ,Analytics,2 years after last activity,0,730.0
+__utmx,,Analytics,18 months,0,540.0
+__utmxx,,Analytics,18 months,0,540.0
+FPAU,,Marketing,session,0,0.0
+FPID,,Analytics,session,0,0.0
+FPLC,,Analytics,session,0,0.0
+_GRECAPTCHA,google.com,Functional,179 days,0,179.0
+pm_sess,,Functional,30 minutes,0,0.020833333333333336
+pm_sess_NNN,,Functional,30 minutes,0,0.020833333333333336
+ANID,,Functional,13 months,0,390.0
+GA_OPT_OUT,google-analytics.com,Functional,10 Nov 2030,0,
+Conversion,www.googleadservices.com,Marketing,90 days,0,90.0
+_opt_awkid,,Analytics,24 hours,0,1.0
+_opt_awgid,,Analytics,24 hours,0,1.0
+_opt_awmid,,Analytics,24 hours,0,1.0
+_gaexp_rc,,Analytics,24 hours,0,1.0
+_opt_awcid,,Analytics,24 hours,0,1.0
+PAIDCONTENT,doubleclick.net,Marketing,30 Days,0,30.0
+_opt_expid,,Analytics,10 seconds,0,0.00011574074074074073
+_gcl_ha,,Marketing,90 Days,0,90.0
+_gcl_gf,,Marketing,90 Days,0,90.0
+_gcl_aw,,Marketing,90 Days,0,90.0
+_gcl_gs,,Marketing,90 Days,0,90.0
+_gcl_gb,,Marketing,90 Days,0,90.0
+_gac_gb_,,Marketing,90 Days,1,90.0
+FPGCLGB,,Marketing,90 Days,0,90.0
+FPGCLAW,,Marketing,90 Days,0,90.0
+__gsas,,Marketing,3 months,0,90.0
+__gpi,,Marketing,13 months,0,390.0
+__gpi_optout,,Marketing,13 months,0,390.0
+GED_PLAYLIST_ACTIVITY,,Marketing,session,0,0.0
+ACLK_DATA,,Marketing,5 minutes,0,0.0034722222222222225
+_Secure-ENID,,Functional,13 months,0,390.0
+Secure-YEC,,Functional,13 months,0,390.0
+CGIC,,Functional,6 months,0,180.0
+_Secure-YEC,,Functional,13 months,0,390.0
+__Secure-YNID,,Functional,180 days,0,180.0
+AdID,,Marketing,2 weeks,0,14.0
+DSID,,Marketing,2 weeks,0,14.0
+gcl,,Marketing,90 days,0,90.0
+gac,,Marketing,90 days,0,90.0
+AEC,google.com,Functional,6 months,0,180.0
+ADS_VISITOR_ID,google.com,Marketing,2 months,0,60.0
+__Secure-3PSIDCC,google.com,Marketing,2 years,0,730.0
+__Secure-3PSIDTS,google.com,Marketing,2 years,0,730.0
+__Secure-1PSIDTS,google.com,Marketing,2 years,0,730.0
+__Secure-1PAPISID,google.com,Marketing,2 years,0,730.0
+__Secure-3PSID,google.com,Marketing,2 years,0,730.0
+__Secure-1PSID,google.com,Marketing,2 years,0,730.0
+__Secure-1PSIDCC,google.com,Marketing,2 years,0,730.0
+__Secure-3PAPISID,google.com,Marketing,2 years,0,730.0
+OGPC,google.com,Marketing,1 month,0,30.0
+OGP,google.com,Marketing,2 months,0,60.0
+1P_JAR,.gstatic.com,Marketing,1 month,0,30.0
+CONSENT,.gstatic.com,Functional,20 years,0,7300.0
+SOCS,google.com,Functional,13 months,0,390.0
+ACCOUNT_CHOOSER,accounts.google.com,Functional,session,0,0.0
+SMSV,accounts.google.com,Functional,session,0,0.0
+__Host-1PLSID,accounts.google.com,Functional,1 year,0,365.0
+__Host-3PLSID,accounts.google.com,Functional,1 year,0,365.0
+__Host-GAPS,accounts.google.com,Functional,1 year,0,365.0
+LSOLH,accounts.google.com,Functional,1 year,0,365.0
+g_enabled_idps,accounts.google.com,Functional,1 year,0,365.0
+G_AUTHUSER_H,accounts.google.com,Functional,session,0,0.0
+__Secure-ENID,.google.com,Functional,11 Months,0,330.0
+SEARCH_SAMESITE,google.com,Functional,session,0,0.0
+AID,google.com,Marketing,1 year,0,365.0
+SID,google.com,Marketing,2 years,0,730.0
+HSID,google.com,Marketing,2 years,0,730.0
+APISID,google.com,Marketing,2 years,0,730.0
+SAPISID,google.com,Marketing,2 years,0,730.0
+SSID,google.com,Marketing,2 years,0,730.0
+SIDCC,google.com,Marketing,2 years,0,730.0
+OTZ,google.com,Marketing,17 days,0,17.0
+A,google.com,Marketing,17 days,0,17.0
+DV,google.com,Marketing,1 year,0,365.0
+NID,google.com,Marketing,1 year,0,365.0
+TAID,google.com,Marketing,14 days,0,14.0
+FPGCLDC,google.com,Marketing,90 days,0,90.0
+_gcl_au,,Marketing,3 months,0,90.0
+_gcl_dc,,Marketing,3 months,0,90.0
+_gaexp,,Functional,90 days,0,90.0
+GCLB,,Functional,Session,0,0.0
+FCCDCF,,Analytics,13 months,0,390.0
+FCNEC,,Analytics,13 months,0,390.0
+receive-cookie-deprecation,,Functional,180 days,0,180.0
+_dcid,,Marketing,400 days,0,400.0
+SNID,.google.com,Marketing,6 months,0,180.0
+cookies_accepted,.developers.google.com,Marketing,1 year,0,365.0
+django_language,,Functional,Session,0,0.0
+GN_PREF,news.google.com,Marketing,1 year,0,365.0
+OSID,.google.com,Marketing,6 months,0,180.0
+__Secure-OSID,.google.com,Marketing,6 months,0,180.0
+LSID,.google.com,Marketing,6 months,0,180.0
+COMPASS,.google.com,Marketing,2 days,0,2.0
+UULE,.google.com,Marketing,6 hours,0,0.25
+IDE,doubleclick.net (3rd party),Marketing,2 years,0,730.0
+ID,doubleclick.net (3rd party),Marketing,2 months,0,60.0
+RUL,doubleclick.net (3rd party),Marketing,1 year,0,365.0
+FLC,doubleclick.net (3rd party),Marketing,10 seconds,0,0.00011574074074074073
+__gads,,Marketing,various,0,
+GoogleAdServingTest,,Marketing,session,0,0.0
+ar_debug,doubleclick.net,Marketing,Persistent,0,
+test_cookie,doubleclick.net,Functional,1 year,0,365.0
+APC,doubleclick.net,Marketing,6 months,0,180.0
+S1,nl.sitestat.com (3rd party),Analytics,5 years,0,1825.0
+C1,nl.sitestat.com (3rd party),Analytics,5 years,0,1825.0
+s_cc,,Analytics,End of session (browser),0,0.0
+s_sq,,Analytics,End of session (browser),0,0.0
+s_vi, or 207.net (3rd party),Analytics,2 years,1,730.0
+s_fid,,Analytics,5 years,0,1825.0
+fid,,Analytics,2 years,0,730.0
+s_ecid,,Marketing,2 years,0,730.0
+s_ppv,,Analytics,session,0,0.0
+s_tp,,Analytics,session,0,0.0
+sat_track,,Functional,90 days,0,90.0
+demdex, or demdex.net (3rd party),Marketing,180 days after last activity or 10 years when opting out,0,180.0
+dextp,,Marketing,180 days after last activity ,0,180.0
+dst,,Marketing,180 days after last activity or 10 years when opting out,0,180.0
+_dp, or demdex.net (3rd party),Marketing,30 seconds,0,0.0003472222222222222
+aam_uuid,,Marketing,1 month,0,30.0
+AMCV_,,Marketing,2 years,1,730.0
+AMCVS_,,Marketing,Session,1,0.0
+mbox,,Marketing,2 years,0,730.0
+at_check,,Functional,session,0,0.0
+renderid,,Functional,session,0,0.0
+dpm,,Marketing,180 days,0,180.0
+TPC,adform.net (3rd party),Marketing,14 days,0,14.0
+C,adform.net (3rd party),Marketing,60 days till 3650 days,0,60.0
+uid,adform.net (3rd party),Marketing,60 days,0,60.0
+cid,adform.net (3rd party),Marketing,60 days,0,60.0
+GCM,adform.net (3rd party),Marketing,1 day,0,1.0
+CM,adform.net (3rd party),Marketing,1 day,0,1.0
+CM14,adform.net (3rd party),Marketing,1 day,0,1.0
+otsid,adform.net (3rd party),Marketing,365 days,0,365.0
+adtrc,adform.net (3rd party),Marketing,7 days,0,7.0
+SR,adform.net (3rd party),Marketing,1 day,1,1.0
+CT,adform.net (3rd party),Marketing,1 hour,1,0.041666666666666664
+EBFCD,adform.net (3rd party),Marketing,7 days,1,7.0
+EBFC,adform.net (3rd party),Marketing,7 days,1,7.0
+CFFC,adform.net (3rd party),Marketing,7 days,1,7.0
+DigiTrust.v1.identity,adform.net (3rd party),Marketing,7 days,0,7.0
+adformfrpid,,Marketing,30 days,0,30.0
+lu,facebook.com (3rd party),Marketing,2 year,0,730.0
+xs,facebook.com (3rd party),Marketing,90 days,0,90.0
+c_user,facebook.com (3rd party),Marketing,90 days,0,90.0
+m_user,facebook.com (3rd party),Marketing,90 days,0,90.0
+pl,facebook.com (3rd party),Marketing,90 days,0,90.0
+dbln,facebook.com (3rd party),Marketing,2 years,0,730.0
+aks,facebook.com (3rd party),Marketing,30 days,0,30.0
+aksb,facebook.com (3rd party),Marketing,30 minutes,0,0.020833333333333336
+sfau,facebook.com (3rd party),Marketing,1 day,0,1.0
+ick,facebook.com (3rd party),Marketing,2 years,0,730.0
+csm,facebook.com (3rd party),Marketing,90 days,0,90.0
+s,facebook.com (3rd party),Marketing,90 days,0,90.0
+datr,facebook.com (3rd party),Marketing,2 years,0,730.0
+sb,facebook.com (3rd party),Marketing,2 years,0,730.0
+fr,facebook.com (3rd party),Marketing,90 days,0,90.0
+oo,facebook.com (3rd party),Marketing,5 years,0,1825.0
+ddid,facebook.com (3rd party),Marketing,28 days,0,28.0
+locale,facebook.com (3rd party),Marketing,7 days,0,7.0
+_fbp,facebook.com (3rd party),Marketing,4 months,0,120.0
+_fbc,facebook.com (3rd party),Marketing,2 years,0,730.0
+js_ver,facebook.com (3rd party),Marketing,7 days,0,7.0
+rc,facebook.com (3rd party),Marketing,7 days,0,7.0
+campaign_click_url,facebook.com (3rd party),Marketing,30 days,0,30.0
+wd,facebook.com (3rd party),Functional,Session,0,0.0
+usida,facebook.com (3rd party),Marketing,Session,0,0.0
+presence,facebook.com (3rd party),Functional,Session,0,0.0
+fl_inst,creative-serving.com (3rd party),Marketing,7 days,0,7.0
+pvc2,creative-serving.com (3rd party),Marketing,13 months,0,390.0
+pcc2,creative-serving.com (3rd party),Marketing,13 months,0,390.0
+trc,creative-serving.com (3rd party),Marketing,13 months,0,390.0
+tuuid,creative-serving.com (3rd party),Marketing,13 months,0,390.0
+ad2,creative-serving.com (3rd party),Marketing,13 months,0,390.0
+MR,.bing.com (3rd party) or .microsoft.com (3rd party),Marketing,6 months,0,180.0
+MUID,.bing.com (3rd party) or .microsoft.com (3rd party),Marketing,1 year,0,365.0
+MUIDB,.bing.com (3rd party) or .microsoft.com (3rd party),Marketing,1 year,0,365.0
+MC1,.bing.com (3rd party) or .microsoft.com (3rd party),Marketing,1 year,0,365.0
+MSFPC,.bing.com (3rd party) or .microsoft.com (3rd party),Marketing,1 year,0,365.0
+_uetsid,.bing.com (3rd party) or .microsoft.com (3rd party),Marketing,30 minutes,0,0.020833333333333336
+_uetvid,.bing.com (3rd party) or .microsoft.com (3rd party),Marketing,16 days,0,16.0
+ANON,microsoft.com (3rd party),Marketing,1 year,0,365.0
+ANONCHK,microsoft.com (3rd party),Marketing,10 minutes,0,0.006944444444444445
+CC,microsoft.com (3rd party),Marketing,1 year,0,365.0
+PPAuth,microsoft.com (3rd party),Functional,5 years,0,1825.0
+MSPAuth,microsoft.com (3rd party),Functional,5 years,0,1825.0
+MSNRPSAuth,microsoft.com (3rd party),Functional,5 years,0,1825.0
+KievRPSAuth,microsoft.com (3rd party),Functional,5 years,0,1825.0
+WLSSC,microsoft.com (3rd party),Functional,5 years,0,1825.0
+MSPProf,microsoft.com (3rd party),Functional,5 years,0,1825.0
+MC0,microsoft.com (3rd party),Functional,End of session (browser),0,0.0
+MS0,microsoft.com (3rd party),Functional,End of session (browser),0,0.0
+NAP,microsoft.com (3rd party),Marketing,1 year,0,365.0
+MH,microsoft.com (3rd party),Marketing,End of session (browser),0,0.0
+childinfo,microsoft.com (3rd party),Marketing,5 years,0,1825.0
+kcdob,microsoft.com (3rd party),Marketing,5 years,0,1825.0
+kcrelid,microsoft.com (3rd party),Marketing,5 years,0,1825.0
+kcru,microsoft.com (3rd party),Marketing,5 years,0,1825.0
+pcfm,microsoft.com (3rd party),Marketing,5 years,0,1825.0
+x-ms-gateway-slice,microsoft.com (3rd party),Functional,End of session (browser),0,0.0
+ToptOut,.bing.com (3rd party) or .microsoft.com (3rd party),Marketing,1 year,0,365.0
+ACH01,.bing.com (3rd party) or .microsoft.com (3rd party),Marketing,End of session (browser),0,0.0
+AADSSO,microsoft.com (3rd party),Functional,End of session (browser),0,0.0
+brcap,microsoft.com (3rd party),Functional,1 year,0,365.0
+SRM_B,microsoft.com (3rd party),Functional,1 year,0,365.0
+_RwBf,bing.com,Marketing,1 year,0,365.0
+_HPVN,bing.com,Marketing,1 year,0,365.0
+_UR,bing.com,Marketing,1 year,0,365.0
+OID,bing.com,Marketing,3 months,0,90.0
+OIDI,bing.com,Marketing,3 months,0,90.0
+OIDR,bing.com,Marketing,3 months,0,90.0
+BCP,bing.com,Marketing,1 year,0,365.0
+BFBUSR,bing.com,Marketing,1 year,0,365.0
+BFB,bing.com,Marketing,1 year,0,365.0
+ACL,bing.com,Marketing,3 months,0,90.0
+ACLUSR,bing.com,Marketing,1 year,0,365.0
+MSPTC,bing.com,Marketing,1 year,0,365.0
+buid,microsoft.com (3rd party),Functional,1 month,0,30.0
+esctx,microsoft.com (3rd party),Functional,session,0,0.0
+fpc,microsoft.com (3rd party),Functional,session,0,0.0
+stsservicecookie,microsoft.com (3rd party),Functional,session,0,0.0
+ARRAffinity,,Functional,1 year,0,365.0
+ARRAffinitySameSite,,Functional,1 year,0,365.0
+.ASPXANONYMOUS,,Functional,session,0,0.0
+.ASPXAUTH,,Functional,session,0,0.0
+nSGt-,microsoft.com (3rd party),Functional,session,1,0.0
+RpsContextCookie,microsoft.com (3rd party),Functional,session,0,0.0
+ASLBSACORS,,Functional,Session,0,0.0
+ASLBSA,,Functional,Session,0,0.0
+ASPSESSIO,,Functional,Session,1,0.0
+ApplicationGatewayAffinity,,Functional,Session,0,0.0
+ApplicationGatewayAffinityCORS,,Functional,Session,0,0.0
+VisitorStorageGuid,,Functional,Session,0,0.0
+.AspNetCore.Mvc.CookieTempDataProvider,,Functional,Session,0,0.0
+x-ms-cpim-admin,,Functional,Session,0,0.0
+x-ms-cpim-slice,,Functional,Session,0,0.0
+x-ms-cpim-trans,,Functional,Session,0,0.0
+x-ms-cpim-sso,,Functional,Session,1,0.0
+x-ms-cpim-cache,,Functional,Session,1,0.0
+x-ms-cpim-csrf,,Functional,Session,0,0.0
+x-ms-cpim-dc,,Functional,Session,0,0.0
+x-ms-cpim-ctx,,Functional,Session,0,0.0
+x-ms-cpim-rp,,Functional,Session,0,0.0
+x-ms-cpim-rc,,Functional,Session,0,0.0
+x-ms-cpim-geo,,Functional,1 hour,0,0.041666666666666664
+Dynamics365PortalAnalytics,,Functional,90 days,0,90.0
+ai_session,,Functional,Session,0,0.0
+ai_user,,Functional,1 year,0,365.0
+AADNonce.forms,forms.office.comm,Functional,session,0,0.0
+DcLcid,forms.office.comm,Functional,90 days,0,90.0
+_clck,clarity.ms,Analytics,1 year,0,365.0
+_clsk,clarity.ms,Analytics,session,0,0.0
+SM,clarity.ms,Analytics,session,0,0.0
+CLID,clarity.ms,Analytics,1 year,0,365.0
+MicrosoftApplicationsTelemetryDeviceId,,Analytics,1 year,0,365.0
+esctx-,.login.microsoftonline.com,Functional,session,1,0.0
+isFirstSession,,Functional,Session,1,0.0
+MSO,,Functional,1 Year,1,365.0
+X-FD-FEATURES,,Analytics,1 Year,1,365.0
+X-FD-Time,,Analytics,1 Year,1,365.0
+ASP.NET_SessionId,,Functional,session,0,0.0
+guest_id,twitter.com (3rd party),Marketing,2 years,0,730.0
+personalization_id,twitter.com (3rd party),Marketing,2 years,0,730.0
+ct0,twitter.com (3rd party),Marketing,2 years,0,730.0
+gt,twitter.com (3rd party),Marketing,1 year,0,365.0
+guest_id_marketing,twitter.com (3rd party),Marketing,2 years,0,730.0
+guest_id_ads,twitter.com (3rd party),Marketing,2 years,0,730.0
+muc_ads,t.co,Marketing,24 months,0,720.0
+_twitter_sess,twitter.com (3rd party),Marketing,Session,0,0.0
+ads_prefs,.twitter.com,Marketing,2 years,0,730.0
+auth_token,.twitter.com,Marketing,2 years,0,730.0
+dnt,.twitter.com,Marketing,2 years,0,730.0
+eu_cn,.twitter.com,Marketing,2 years,0,730.0
+external_referer,.twitter.com,Marketing,2 years,0,730.0
+kdt,.twitter.com,Marketing,2 years,0,730.0
+remember_checked_on,.twitter.com,Marketing,2 years,0,730.0
+rweb_optin,.twitter.com,Marketing,2 years,0,730.0
+syndication_guest_id,.twitter.com,Marketing,2 years,0,730.0
+twid,.twitter.com,Marketing,2 years,0,730.0
+tfw_exp,.twitter.com,Marketing,2 years,0,730.0
+__insp_pad,Inspectlet.com (3rd party),Analytics,End of session (browser),0,0.0
+__insp_sid,Inspectlet.com (3rd party),Analytics,End of session (browser),0,0.0
+__insp_ref,Inspectlet.com (3rd party),Analytics,End of session (browser),0,0.0
+__insp_scpt,Inspectlet.com (3rd party),Analytics,End of session (browser),0,0.0
+__insp_nv,Inspectlet.com (3rd party),Analytics,End of session (browser),0,0.0
+__insp_wid,Inspectlet.com (3rd party),Analytics,End of session (browser),0,0.0
+__insp_uid,Inspectlet.com (3rd party),Analytics,1 year,0,365.0
+__insp_dct,Inspectlet.com (3rd party),Analytics,Session,0,0.0
+CTK,indeed.com,Analytics,1825 days,0,1825.0
+ctkgen,,Analytics,1 day,0,1.0
+jasx_pool_id,,Analytics,Session,0,0.0
+pagead/conv/%INTEGER%,,Analytics,Session,0,0.0
+tv_spot_tracker,,Analytics,End of session (browser),0,0.0
+cookie-consent-io,,Functional,1 year,0,365.0
+cookie-consent-io-timestamp,,Functional,30 days,1,30.0
+cookie-consent-io-gdpr,,Functional,1 year,0,365.0
+ccec_user,,Marketing,1 year,0,365.0
+GPS,youtube.com (3rd party),Marketing,1 day,0,1.0
+VISITOR_INFO1_LIVE,youtube.com (3rd party),Marketing,179 days,0,179.0
+PREF,youtube.com (3rd party),Functional,10 years from set/ update,0,3650.0
+YSC,youtube.com (3rd party),Functional,Session,0,0.0
+DEVICE_INFO,youtube.com (3rd party),Functional,179 days,0,179.0
+LOGIN_INFO,youtube.com (3rd party),Functional,2 years,0,730.0
+VISITOR_PRIVACY_METADATA,youtube.com (3rd party),Marketing,180 days,0,180.0
+__Secure-ROLLOUT_TOKEN,youtube.com (3rd party),Marketing,180 days,0,180.0
+__adm_ui,admatic.com.tr (3rd party),Marketing,1 year,0,365.0
+__adm_uiex,admatic.com.tr (3rd party),Marketing,1 year,0,365.0
+__adm_usyncc,admatic.com.tr (3rd party),Marketing,5 days,0,5.0
+uids,admatic.com.tr (3rd party),Marketing,3 months,0,90.0
+__cfduid,,Functional,5 years,0,1825.0
+__cfruid,,Functional,session,0,0.0
+__cf_bm,,Functional,session,0,0.0
+cf_chl_2,,Functional,session,0,0.0
+__cflb,,Functional,session,0,0.0
+_cfuvid,,Functional,session,0,0.0
+cf_clearance,,Functional,session,0,0.0
+__cfseq,,Functional,session,0,0.0
+cf_ob_info,,Functional,session,0,0.0
+cf_use_ob,,Functional,session,0,0.0
+__cfwaitingroom,,Functional,session,0,0.0
+cf_chl_rc_i,,Functional,session,0,0.0
+cf_chl_rc_ni,,Functional,session,0,0.0
+cf_chl_rc_m,,Functional,session,0,0.0
+__uin_bw,.go.sonobi.com (3rd party),Marketing,1 month,0,30.0
+__uir_bw,.go.sonobi.com (3rd party),Marketing,1 day,0,1.0
+__uis,.go.sonobi.com (3rd party),Marketing,29 days,0,29.0
+HAPLB5S,.go.sonobi.com (3rd party),Marketing,29 days,0,29.0
+__uin_mm,sonobi.com,Marketing,44 days,0,44.0
+__uir_mm,sonobi.com,Marketing,14 days,0,14.0
+HAPLB8,go.sonobi.com,Marketing,session,1,0.0
+_dbefe,contextweb.com (3rd party),Marketing,Session,0,0.0
+_hjHasCachedUserAttributes,,Analytics,365 days,0,365.0
+_hjid,,Analytics,365 days,0,365.0
+hj_visitor,,Analytics,Session,0,0.0
+_hjIncludedInSample,,Analytics,365 days,0,365.0
+_hjClosedSurveyInvites,,Analytics,365 days,0,365.0
+_hjDonePolls,,Analytics,365 days,0,365.0
+_hjMinimizedPolls,,Analytics,365 days,0,365.0
+_hjDoneTestersWidgets,,Analytics,365 days,0,365.0
+_hjMinimizedTestersWidgets,,Analytics,365 days,0,365.0
+_hjShownFeedbackMessage,,Analytics,365 days,0,365.0
+_hjTLDTest,,Functional,session,0,0.0
+_hjUserAttributesHash,,Functional,session,0,0.0
+_hjCachedUserAttributes,,Analytics,session,0,0.0
+_hjLocalStorageTest,,Functional,,0,
+_hjptid,,Functional,session,0,0.0
+_hjAbsoluteSessionInProgress,,Functional,30 minutes,0,0.020833333333333336
+_hjFirstSeen,,Functional,30 minutes,0,0.020833333333333336
+_hjIncludedInPageviewSample,,Functional,30 minutes,0,0.020833333333333336
+_hjIncludedInSessionSample,,Functional,30 minutes,1,0.020833333333333336
+_hjSession_,,Functional,30 minutes,1,0.020833333333333336
+_hjSessionUser_,,Functional,365 days,1,365.0
+_hjSessionTooLarge,,Functional,session,0,0.0
+_hjSessionRejected,,Functional,session,0,0.0
+_hjSessionResumed,,Functional,session,0,0.0
+hjViewportId,,Functional,Session,0,0.0
+_hjSessionStorageTest,,Functional,Session,0,0.0
+_hjCookieTest,,Functional,Session,0,0.0
+ac_enable_tracking,,Marketing,29 days,0,29.0
+prism_,,Marketing,30 days,1,30.0
+ASP.NET_Sessio,,Functional,Session,0,0.0
+ASP.NET_Sessio_Fallback,,Functional,Session,0,0.0
+JSESSIO,,Functional,Session,0,0.0
+ORA_WWV_APP_,,Functional,Session,1,0.0
+ELOQUA,.eloqua.com,Analytics,13 months,0,390.0
+ELQSTATUS,.eloqua.com,Analytics,13 months,0,390.0
+laravel_session,,Functional,Session,0,0.0
+PHPSESSID,,Functional,Sessions,0,0.0
+__Secure-PHPSESSID,,Functional,Sessions,0,0.0
+lidc,linkedin.com (3rd party),Marketing,1 day,0,1.0
+bcookie,linkedin.com (3rd party),Marketing,1 year,0,365.0
+bscookie,linkedin.com (3rd party),Marketing,1 year,0,365.0
+trkCode,linkedin.com (3rd party),Marketing,1 year,0,365.0
+trkInfo,linkedin.com (3rd party),Marketing,1 year,0,365.0
+li_oatml,linkedin.com (3rd party),Marketing,30 days,0,30.0
+liap,linkedin.com (3rd party),Marketing,90 days,0,90.0
+lissc,linkedin.com (3rd party),Marketing,1 year,0,365.0
+spectroscopyId,linkedin.com (3rd party),Marketing,session,0,0.0
+UserMatchHistory,linkedin.com (3rd party),Marketing,session,0,0.0
+lang,linkedin.com (3rd party),Functional,session,0,0.0
+li_gc,linkedin.com (3rd party),Functional,2 years,0,730.0
+li_rm,linkedin.com (3rd party),Functional,1 year,0,365.0
+AnalyticsSyncHistory,linkedin.com (3rd party),Analytics,30 days,0,30.0
+ln_or,,Analytics,1 day,0,1.0
+li_sugr,,Marketing,90 days,0,90.0
+sdsc,.linkedin.com,Functional,Session,0,0.0
+li_mc,.linkedin.com,Functional,6 months,0,180.0
+lms_ads,.linkedin.com,Marketing,30 days,0,30.0
+_guid,linkedin.com,Marketing,90 days,0,90.0
+BizographicsOptOut,.linkedin.com,Marketing,10 years,0,3650.0
+IRLD,.linkedin.com,Marketing,2 years,0,730.0
+l_page,.linkedin.com,Analytics,6 months,0,180.0
+ABSELB,.linkedin.com,Marketing,2 years,0,730.0
+brwsr,.linkedin.com,Marketing,2 years,0,730.0
+lihc_auth_,.linkedin.com,Functional,Session,0,0.0
+li_a,.linkedin.com,Functional,30 days,0,30.0
+li_ep_auth_context,.linkedin.com,Functional,30 days,0,30.0
+fcookie,.linkedin.com,Functional,7 days,0,7.0
+ccookie,.linkedin.com,Functional,20 minutes,0,0.01388888888888889
+chp_token,.linkedin.com,Functional,Session,0,0.0
+li_cu,.linkedin.com,Functional,15 minutes,0,0.010416666666666668
+denial-client-ip,.linkedin.com,Functional,5 seconds,0,5.7870370370370366e-05
+denial-reason-code,.linkedin.com,Functional,5 seconds,0,5.7870370370370366e-05
+rtc,.linkedin.com,Functional,120 seconds,0,0.0013888888888888887
+li_referer,.linkedin.com,Functional,15 minutes,0,0.010416666666666668
+f_token,.linkedin.com,Functional,3 minutes,0,0.0020833333333333333
+li_apfcdc,.linkedin.com,Functional,10 hours,0,0.41666666666666663
+li_odapfcc,.linkedin.com,Functional,2 Years,0,730.0
+ac_L,.linkedin.com,Functional,180 days,0,180.0
+ac_LD,.linkedin.com,Functional,180 days,0,180.0
+recent_history_status,.linkedin.com,Functional,10 years,0,3650.0
+all_u_b,.linkedin.com,Functional,21 days,0,21.0
+uh,.linkedin.com,Functional,Session,0,0.0
+pushPermInfo,.linkedin.com,Functional,365 days,0,365.0
+pushPermState,.linkedin.com,Functional,30 days,0,30.0
+wwepo,.linkedin.com,Functional,90 days,0,90.0
+li_ec,.linkedin.com,Functional,6 months,0,180.0
+li_gpc,.linkedin.com,Functional,1 hour,0,0.041666666666666664
+li_gp,.linkedin.com,Functional,1 year,0,365.0
+PLAY_FLASH,.linkedin.com,Functional,Session,0,0.0
+PLAY_LANG,.linkedin.com,Functional,Session,0,0.0
+PLAY_SESSION,.linkedin.com,Functional,Session,0,0.0
+redirectFromM2MInviteAccept,linkedin.com,Functional,Session,0,0.0
+redirectFromM2MInviteSent,.linkedin.com,Functional,Session,0,0.0
+cookie.policy.banner.eu,.linkedin.com,Functional,365 days,0,365.0
+cookie.policy.banner.nl,.linkedin.com,Functional,365 days,0,365.0
+appName,linkedin.com,Functional,Session,0,0.0
+appLang,linkedin.com,Functional,Session,0,0.0
+lls-integration,.linkedin.com,Functional,30 days,0,30.0
+feed-sort,.linkedin.com,Functional,1 day,0,1.0
+abiRedirect,.linkedin.com,Functional,Session,0,0.0
+lil-lang,.linkedin.com,Functional,Session,0,0.0
+li_alerts,.linkedin.com,Functional,1 year,0,365.0
+li_theme,.linkedin.com,Functional,6 months,0,180.0
+integration_type,linkedin.com,Functional,30 days,0,30.0
+li_theme_set,.linkedin.com,Functional,6 months,0,180.0
+lms_analytics,.linkedin.com,Functional,30 days,0,30.0
+li_fat_id,,Functional,30 days,0,30.0
+li_giant,,Functional,7 days,0,7.0
+queryString,,Analytics,15 days,0,15.0
+VID,.linkedin.com,Analytics,1 year,0,365.0
+recent_history,.linkedin.com,Functional,90 days,0,90.0
+sharebox-suggestion,.linkedin.com,Analytics,Session,0,0.0
+li_cc,.linkedin.com,Analytics,1 week,0,7.0
+lss_bundle_viewer,.linkedin.com,Analytics,1 month,0,30.0
+interstitial_page_reg_oauth_url,.linkedin.com,Analytics,1 day,0,1.0
+df_ts,linkedin.com,Analytics,1 day,0,1.0
+li_feed_xray,.linkedin.com,Analytics,Session,0,0.0
+oribi_user_guid,.oribi.io,Analytics,1 year,0,365.0
+oribi_cookie_test,linkedin.com,Analytics,Session,0,0.0
+AWSALB,,Functional,Session,0,0.0
+AWSALBCORS,,Functional,Session,0,0.0
+AWSELBCORS,,Functional,Session,0,0.0
+AWSELB,,Functional,Session,0,0.0
+AWSALBTGCORS,,Functional,Session,0,0.0
+AWSALBTG,,Functional,Session,0,0.0
+aws-csds-token,,Functional,1 hour,0,0.041666666666666664
+aws_lang,,Functional,Session,0,0.0
+aws-target-visitor-id,,Analytics,1 Year,0,365.0
+aws-priv,,Functional,1 Year,0,365.0
+AWSALBAPP-,,Functional,7 days,1,7.0
+aws-waf-token,,Functional,4 days,0,4.0
+ad-id,amazon-adsystem.com,Marketing,190 days,0,190.0
+ad-privacy,amazon-adsystem.com,Marketing,5 years,0,1825.0
+CMID,casalemedia.com,Marketing,1 day,0,1.0
+CMPRO,casalemedia.com,Marketing,1 day,0,1.0
+CMPS,casalemedia.com,Marketing,1 day,0,1.0
+CMRUM3,casalemedia.com,Marketing,1 day,0,1.0
+CMST,casalemedia.com,Marketing,1 day,0,1.0
+cookieJartestCookie,outbrain.com,Marketing,1 day,0,1.0
+obuid,outbrain.com,Marketing,3 months,0,90.0
+apnxs,outbrain.com,Marketing,4 months,0,120.0
+criteo,outbrain.com,Marketing,1 months,0,30.0
+mdfrc,outbrain.com,Marketing,4 months,0,120.0
+adrl,outbrain.com,Marketing,4 months,0,120.0
+ttd,outbrain.com,Marketing,4 months,0,120.0
+recs,outbrain.com,Marketing,1 minute,0,0.0006944444444444445
+_cq_duid,,Functional,3 months,0,90.0
+_cq_suid,,Functional,3 months,0,90.0
+jpxumaster,justpremium.com,Marketing,1 month,0,30.0
+jpxumatched,justpremium.com,Marketing,1 month,0,30.0
+PUBMDCID,pubmatic.com,Marketing,3 months,0,90.0
+pp,pubmatic.com,Marketing,3 months,0,90.0
+SPugT,pubmatic.com,Marketing,30 days,0,30.0
+KADUSERCOOKIE,pubmatic.com,Marketing,90 days,0,90.0
+PUBRETARGET,pubmatic.com,Marketing,90 days,0,90.0
+KCCH,pubmatic.com,Marketing,30 secs,0,
+SyncRTB,pubmatic.com,Marketing,90 days,1,90.0
+DPSync,pubmatic.com,Marketing,90 days,1,90.0
+ADUSERCOOKIE,pubmatic.com,Marketing,90 days,0,90.0
+PugT,pubmatic.com,Marketing,30 days,0,30.0
+KRTBCOOKIE_,pubmatic.com,Marketing,29 days,1,29.0
+f5_cspm,simage2.pubmatic.com,Analytics,Session,0,0.0
+KTPCACOOKIE,pubmatic.com,Functional,90 days,0,90.0
+COKENBLD,pubmatic.com,Functional,1 day,0,1.0
+USCC,pubmatic.com,Marketing,1 day,0,1.0
+DPPIX_ON,pubmatic.com,Marketing,20 seconds,0,0.00023148148148148146
+SYNCUPPIX_ON,pubmatic.com,Marketing,20 seconds,0,0.00023148148148148146
+PUBUIDSYNCUPFQ,pubmatic.com,Functional,3 months,0,90.0
+camfreq_,pubmatic.com,Marketing,30 days,1,30.0
+pubfreq_,pubmatic.com,Marketing,30 days,1,30.0
+pubtime_,pubmatic.com,Functional,1 day,1,1.0
+PMFREQ_ON,pubmatic.com,Functional,1 day,0,1.0
+DPFQ,pubmatic.com,Marketing,90 days,0,90.0
+pi,pubmatic.com,Marketing,1 day,0,1.0
+FPtrust,pubmatic.com,Functional,1 day,0,1.0
+_curtime,pubmatic.com,Functional,1 day,0,1.0
+PMDTSHR,pubmatic.com,Functional,1 day,0,1.0
+chkSecSet,pubmatic.com,Functional,3 months,0,90.0
+chkChromeAb67,pubmatic.com,Functional,3 months,0,90.0
+chkChromeAb67Sec,pubmatic.com,Functional,3 months,0,90.0
+pubsyncexp,pubmatic.com,Functional,1 day,0,1.0
+ipc,pubmatic.com,Functional,1 year,0,365.0
+Kiyohnl,kiyoh.nl,Functional,1 year,0,365.0
+id5,id5-sync.com,Marketing,1 day,0,1.0
+cip,id5-sync.com,Marketing,1 day,0,1.0
+car,id5-sync.com,Marketing,1 day,0,1.0
+callback,id5-sync.com,Marketing,1 day,0,1.0
+cnac,id5-sync.com,Marketing,1 day,0,1.0
+cf,id5-sync.com,Marketing,1 day,0,1.0
+gdpr,id5-sync.com,Functional,1 day,0,1.0
+gpp,id5-sync,Functional,Session,0,0.0
+UIDR,.scorecardresearch.com,Marketing,2 years,0,730.0
+UID,.scorecardresearch.com,Marketing,2 years,0,730.0
+PID,.scorecardresearch.com,Marketing,1 year,0,365.0
+XID,.scorecardresearch.com,Marketing,1 year,0,365.0
+SEUNCY,semasio.net,Marketing,179 days,0,179.0
+ljt_reader,,Marketing,1 year,0,365.0
+rek_content,rekmob.com,Marketing,6 days,0,6.0
+um,ad.360yield.com,Marketing,90 days,0,90.0
+umeh,ad.360yield.com,Marketing,90 days,0,90.0
+BSWtracker,vmg.host,Marketing,694 days,0,694.0
+_rxuuid,1rx.io,Marketing,1 year,0,365.0
+AA003,atdmt.com,Marketing,3 months,0,90.0
+ATN,atdmt.com,Marketing,3 months,0,90.0
+tt_viewer,teads.com,Marketing,1 year,0,365.0
+tt_bluekai,.teads.tv,Marketing,1 day,0,1.0
+tt_exelate,.teads.tv,Marketing,1 day,0,1.0
+tt_liveramp,.teads.tv,Marketing,1 day,0,1.0
+tt_neustar,.teads.tv,Marketing,1 day,0,1.0
+tt_salesforce,.teads.tv,Marketing,1 day,0,1.0
+cfid,,Functional,1 day,0,1.0
+cftoken,,Functional,1 day,0,1.0
+um2,visx.net,Marketing,2 years,0,730.0
+tuuid_lu,bidswitch.net,Marketing,3 months,0,90.0
+uu,adscale.de,Marketing,1 year,0,365.0
+cct,adscale.de,Marketing,session,0,0.0
+tu,adscale.de,Marketing,29 days,0,29.0
+betweendigital.com,ut,Marketing,10 years,0,3650.0
+ss,betweendigital.com,Functional,10 years,0,3650.0
+st_csd,seedtag.com,Marketing,1 year,0,365.0
+st_cs,seedtag.com,Marketing,1 year,0,365.0
+st_uid,seedtag.com,Marketing,1 year,0,365.0
+st_cnt,seedtag.com,Marketing,1 year,0,365.0
+st_chc,seedtag.com,Marketing,1 year,0,365.0
+st_ssp,seedtag.com,Marketing,1 year,0,365.0
+cnfq,smartadserver.com,Marketing,360 minutes,0,0.25
+lcsrc,smartadserver.com,Marketing,13 months,0,390.0
+dyncdn,smartadserver.com,Functional,1 day,0,1.0
+gid,smartadserver.com,Marketing,13 months,0,390.0
+csfq,smartadserver.com,Marketing,6 hours,0,0.25
+partner-,smartadserver.com,Marketing,13 months,1,390.0
+vs,smartadserver.com,Analytics,session,0,0.0
+Comp,smartadserver.com,Marketing,13 months,0,390.0
+Pwb,smartadserver.com,Marketing,2 days,0,2.0
+Pdomid,smartadserver.com,Functional,13 months,0,390.0
+sasd,smartadserver.com,Marketing,1 day,0,1.0
+sasd2,smartadserver.com,Marketing,1 day,0,1.0
+TestIfCookie,,Marketing,session cookie,0,0.0
+csync,smartadserver.com,Marketing,1 day,0,1.0
+TestIfCookieP,smartadserver.com,Marketing,13 months,0,390.0
+pid,.smartadserver.com,Marketing,13 months,0,390.0
+pbw,.smartadserver.com,Analytics,13 months,0,390.0
+lcsrd,.smartadserver.com,Marketing,13 months,0,390.0
+unruly_m,,Marketing,6 days,1,6.0
+bdswch,outbrain.com,Marketing,3 months,0,90.0
+lidid,liadm.com,Marketing,2 years,0,730.0
+_li_ss,liadm.com,Marketing,1 month,0,30.0
+tluid,3lift.com,Marketing,3 months,0,90.0
+tluidp,3lift.com,Marketing,3 months,0,90.0
+optout,3lift.com,Marketing,5 years,0,1825.0
+sync,3lift.com,Marketing,3 months,0,90.0
+t_gid,taboola.com,Marketing,13 months,0,390.0
+t_pt_gid,.taboola.com,Functional,1 Year,0,365.0
+taboola_session_id,.taboola.com,Marketing,Session,0,0.0
+taboola_select,.taboola.com,Functional,1 year,0,365.0
+taboola_fp_td_user_id,.taboola.com,Functional,1 year,0,365.0
+_tb_sess_r,.taboola.com,Functional,30 minutes,0,0.020833333333333336
+_tb_t_ppg,.taboola.com,Marketing,30 minutes,0,0.020833333333333336
+abLdr,.taboola.com,Analytics,3 hours,0,0.125
+abMbl,.taboola.com,Analytics,3 hours,0,0.125
+tb_click_param,.taboola.com,Analytics,50 seconds,0,0.0005787037037037037
+i,,Marketing,1 year,0,365.0
+univ_id,openx.net,Marketing,3 days,0,3.0
+pd,openx.net,Marketing,15 days,0,15.0
+OAID,,Marketing,1 year,0,365.0
+OAGEO,,Marketing,Session,1,0.0
+DG_HID,funda.nl,Marketing,30 days,0,30.0
+DG_IID,funda.nl,Marketing,30 days,0,30.0
+DG_SID,funda.nl,Marketing,30 days,0,30.0
+DG_UID,funda.nl,Marketing,30 days,0,30.0
+DG_ZID,funda.nl,Marketing,30 days,0,30.0
+DG_ZUID,funda.nl,Marketing,30 days,0,30.0
+fonts-loaded,funda.nl,Functional,30 days,0,30.0
+html-classes,funda.nl,Functional,30 days,0,30.0
+SNLB2,funda.nl,Functional,30 days,0,30.0
+lz_last_visit,,Functional,1 Year,0,365.0
+lz_userid,,Functional,1 Year,0,365.0
+lz_visits,,Functional,1 Year,0,365.0
+.secureclient,,Functional,Session,0,0.0
+.securesession,,Functional,Session,0,0.0
+.stateflags,,Functional,Session,0,0.0
+.auth,,Functional,Session,0,0.0
+advst_uid_11,.adxcore.com,Marketing,6 months,0,180.0
+DISPATCHER,dispatcher.adxcore.com,Marketing,6 months,0,180.0
+DSP_UID,fidelity-media.com,Marketing,9 days,0,9.0
+picreel_tracker__visited,,Analytics,Unlimited,0,
+picreel_tracker__first_visit,,Analytics,Unlimited,0,
+picreel_tracker__page_views,,Analytics,Unlimited,0,
+picreel_new_price,,Analytics,Unlimited,0,
+__auc,.trustpilot.com,Analytics,1 year,0,365.0
+ajs_user_id,.trustpilot.com,Analytics,1 year,0,365.0
+ajs_anonymous_id,.trustpilot.com,Analytics,1 year,0,365.0
+ajs_group_id,.trustpilot.com,Analytics,1 year,0,365.0
+__asc,.trustpilot.com,Analytics,1 year,0,365.0
+__insp_norec_sess,inspectlet.com,Analytics,1 year,0,365.0
+__insp_slim,inspectlet.com,Analytics,1 year,0,365.0
+__insp_targlpt,inspectlet.com,Analytics,1 year,0,365.0
+__insp_targlpu,inspectlet.com,Analytics,1 year,0,365.0
+__RequestVerificationToken,,Functional,session,1,0.0
+_cc_aud,crwdcntrl.net,Marketing,269 days,0,269.0
+_cc_cc,crwdcntrl.net,Marketing,session,0,0.0
+_cc_id,crwdcntrl.net,Marketing,269 days,0,269.0
+panoramaId,,Marketing,session,0,0.0
+panoramaId_expiry,,Marketing,session,0,0.0
+panoramaId_expiry_exp,,Marketing,session,0,0.0
+_cc_domain,,Marketing,session,0,0.0
+ab,agkn.com,Marketing,1 year,0,365.0
+bkdc,bluekai.com,Marketing,179 days,0,179.0
+bku,bluekai.com,Marketing,179 days,0,179.0
+everest_g_v2,everesttech.net,Marketing,2 years,0,730.0
+everest_session_v2,everesttech.net,Marketing,session,0,0.0
+ev_tm,everesttech.net,Marketing,2 years,0,730.0
+_tmae,everesttech.net,Marketing,1 year,0,365.0
+_lcc,everesttech.net,Marketing,15 minutes,0,0.010416666666666668
+ev_sync_ax,everesttech.net,Marketing,1 year,0,365.0
+ev_sync_bk,everesttech.net,Marketing,1 year,0,365.0
+ev_sync_dd,everesttech.net,Marketing,1 year,0,365.0
+ev_sync_fs,everesttech.net,Marketing,1 year,0,365.0
+ev_sync_ix,everesttech.net,Marketing,1 year,0,365.0
+ev_sync_nx,everesttech.net,Marketing,1 year,0,365.0
+ev_sync_ox,everesttech.net,Marketing,1 year,0,365.0
+ev_sync_pm,everesttech.net,Marketing,1 year,0,365.0
+ev_sync_rc,everesttech.net,Marketing,1 year,0,365.0
+ev_sync_tm,everesttech.net,Marketing,1 year,0,365.0
+ev_sync_yh,everesttech.net,Marketing,1 year,0,365.0
+adcloud,,Marketing,1 year,0,365.0
+id_adcloud,,Marketing,91 days,0,91.0
+mt_misc,mathtag.com,Marketing,30 days,0,30.0
+mt_mop,mathtag.com,Marketing,30 days,0,30.0
+pl_user_id,powerlinks.com,Marketing,3 months,0,90.0
+pxrc,rlcdn.com,Marketing,2 months,0,60.0
+rlas3,rlcdn.com,Marketing,1 year,0,365.0
+TapAd_DID,tapad.com,Marketing,2 months,0,60.0
+TapAd_TS,tapad.com,Marketing,2 months,0,60.0
+TapAd_3WAY_SYNCS,,Marketing,2 months,0,60.0
+TDCPM,adsrvr.org,Marketing,1 year,0,365.0
+TDID,adsrvr.org,Marketing,1 year,0,365.0
+uid-bp-,stickyadstv.com,Marketing,2 months,1,60.0
+MRM_UID,stickyadstv.com,Marketing,1 month,0,30.0
+uuidc,mathtag.com,Marketing,1 year,0,365.0
+zc,zeotap.com,Marketing,10 years,0,3650.0
+zsc,zeotap.com,Marketing,1 day,0,1.0
+zi,zeotap.com,Marketing,1 year,0,365.0
+idp,zeotap.com,Marketing,1 year,0,365.0
+zuc,zeotap.com,Marketing,1 year,0,365.0
+amplitude_id,trustpilot.com,Marketing,1 year,1,365.0
+3pi,id5-sync.com,Marketing,3 months,0,90.0
+am-uid,admixer.net,Marketing,2 years,0,730.0
+_cc_dc,crwdcntrl.net,Marketing,session,0,0.0
+bkpa,bluekai.com,Marketing,179 days,0,179.0
+_ljtrtb_,lijit.com,Marketing,1 year,1,365.0
+ljtrtb,lijit.com,Marketing,1 year,0,365.0
+uuid,mathtag.com,Marketing,1 year,0,365.0
+_pinterest_cm,pinterest.com,Functional,347 days,0,347.0
+_pinterest_sess,pinterest.com,Functional,session,0,0.0
+_pin_unauth,pinterest.com,Marketing,1 day,0,1.0
+_pinterest_ct_ua,pinterest.com,Marketing,session,0,0.0
+sessionFunnelEventLogged,pinterest.com,Marketing,1 day,0,1.0
+_routing_id,pinterest.com,Marketing,1 day,0,1.0
+_derived_epik,pinterest.com,Marketing,1 year,0,365.0
+_pinterest_ct,,Marketing,1 year,0,365.0
+_pinterest_ct_rt,,Marketing,1 year,0,365.0
+_epik,pinterest.com,Marketing,1 year,0,365.0
+Nop.customer,,Functional,1 month,0,30.0
+NopCommerce.RecentlyViewedProducts,,Functional,10 days,0,10.0
+NOPCOMMERCE.AUTH,,Functional,session,0,0.0
+tsrvid,,Functional,1 year,0,365.0
+product_data_storage,,Functional,session,1,0.0
+mage-cache-sessid,,Functional,session,0,0.0
+mage-cache-storage,,Functional,session,1,0.0
+mage-cache-storage-section-invalidation,,Functional,session,1,0.0
+mage-cache-timeout,,Functional,session,1,0.0
+mage-messages,,Functional,1 year,0,365.0
+mage-translation-file-version,,Functional,session,0,0.0
+mage-translation-storage,,Functional,session,0,0.0
+recently_compared_product,,Functional,session,1,0.0
+recently_compared_product_previous,,Functional,session,1,0.0
+recently_viewed_product,,Functional,session,1,0.0
+recently_viewed_product_previous,,Functional,session,1,0.0
+user_allowed_save_cookie,,Functional,session,0,0.0
+external_no_cache,,Functional,session,0,0.0
+persistent_shopping_cart,,Functional,session,0,0.0
+stf,,Functional,session,0,0.0
+pollN,,Functional,session,0,0.0
+frontend,,Functional,session,0,0.0
+guest-view,,Functional,session,0,0.0
+mage-banners-cache-storage,,Functional,1 hour,0,0.041666666666666664
+searchReport-log,,Functional,1 year,0,365.0
+private_content_version,,Functional,1 year,0,365.0
+X-Magento-Vary,,Functional,session,0,0.0
+section_data_ids,,Functional,session,0,0.0
+section_data_clean,,Functional,1 day,0,1.0
+last_visited_store,,Functional,1 day,0,1.0
+store,,Functional,1 day,0,1.0
+login_redirect,,Functional,session,0,0.0
+dsps:,px.powerlinks.com,Marketing,90 days,1,90.0
+_mb,vuble.tv,Marketing,session,0,0.0
+wordpress_test_cookie,,Functional,session,0,0.0
+componentType,,Functional,session,0,0.0
+componentStyle,,Functional,session,0,0.0
+nrid,,Functional,2 years,0,730.0
+koitk,.marketingautomation.services,Marketing,3 years,0,1095.0
+__ss_referrer,,Marketing,6 hours,0,0.25
+__ss_tk,,Marketing,25 years,0,9125.0
+__ss,,Marketing,30 minutes,0,0.020833333333333336
+_pk_id,,Analytics,13 months,1,390.0
+_pk_ref,,Analytics,6 months,1,180.0
+_pk_ses,,Analytics,30 minutes,1,0.020833333333333336
+_pk_cvar,,Analytics,3 years,0,1095.0
+_pk_hsr,,Analytics,30 minutes,1,0.020833333333333336
+_pk_testcookie,,Analytics,session,1,0.0
+mtm_consent,,Analytics,forever,0,
+mtm_consent_removed,,Analytics,forever,0,
+mtm_cookie_consent,,Analytics,forever,0,
+matomo_ignore,,Analytics,30 years,0,10950.0
+matomo_sessid,,Analytics,14 days,0,14.0
+datatrics_optin,,Marketing,undefined,0,
+datatricsDebugger,,Marketing,undefined,0,
+datatrics_customData,,Marketing,undefined,0,
+_wepublishGa,,Analytics,2 years,0,730.0
+_wepublishGa_gid,,Analytics,24 hours,0,1.0
+OptanonConsent,,Functional,1 year,0,365.0
+OptanonAlertBoxClosed,,Functional,1 year,0,365.0
+OptanonControl,,Functional,1 year,0,365.0
+OneTrustWPCCPAGoogleOptOut,,Functional,365 days,0,365.0
+FunctionalCookie,,Functional,0 days,0,0.0
+_mkto_trk,.onetrust.com,Marketing,729 days,0,729.0
+utm_key,.onetrust.com,Functional,Session,0,0.0
+__Secure-fgpt,.onetrust.com,Functional,Session,0,0.0
+optimizelyEndUserId,,Marketing,6 months,0,180.0
+optimizelyRedirectData,,Marketing,5 seconds,0,5.7870370370370366e-05
+optimizelyDomainTestCookie,,Marketing,6 months,0,180.0
+optimizelyOptOut,,Marketing,10 years,0,3650.0
+wwwchannelme_z_sid,,Functional,session,0,0.0
+app_ts,adscience.nl,Marketing,1 year,0,365.0
+viewer,adscience.nl,Marketing,1 year,0,365.0
+spx_ts,adscience.nl,Marketing,1 year,0,365.0
+adx_ts,adscience.nl,Marketing,1 year,0,365.0
+id_ts,adscience.nl,Marketing,1 year,0,365.0
+SSR-caching,wix.com,Functional,session,0,0.0
+smSession,wix.com,Functional,2 weeks,0,14.0
+svSession,wix.com,Marketing,2 years,0,730.0
+ForceFlashSite,wix.com,Functional,session,0,0.0
+hs,wix.com,Functional,session,0,0.0
+bSession,,Functional,30 minutes,0,0.020833333333333336
+TS01,,Functional,session,1,0.0
+fedops.logger.sessionId,,Functional,12 months,0,360.0
+wixLanguage,,Functional,12 months,0,360.0
+_wixCIDX,,Functional,3 months,0,90.0
+_wix_browser_sess,,Functional,session,0,0.0
+consent-policy,,Functional,12 months,0,360.0
+client-session-bind,,Functional,session,0,0.0
+server-session-bind,,Functional,session,0,0.0
+_ab,shopify.com,Functional,session,0,0.0
+_secure_session_id,shopify.com,Functional,session,0,0.0
+Cart,shopify.com,Functional,14 days,0,14.0
+cart_sig,shopify.com,Functional,14 days,0,14.0
+cart_ts,shopify.com,Functional,14 days,0,14.0
+checkout_token,shopify.com,Functional,14 days,0,14.0
+Secret,shopify.com,Functional,14 days,0,14.0
+Secure_customer_sig,shopify.com,Functional,2 years,0,730.0
+storefront_digest,shopify.com,Functional,2 years,0,730.0
+_shopify_u,shopify.com,Functional,2 years,0,730.0
+_tracking_consent,shopify.com,Marketing,2 years,0,730.0
+_landing_page,shopify.com,Marketing,2 years,0,730.0
+_orig_referrer,shopify.com,Marketing,2 years,0,730.0
+_s,shopify.com,Analytics,2 years,0,730.0
+_shopify_fs,shopify.com,Analytics,2 years,0,730.0
+_shopify_s,shopify.com,Analytics,2 years,0,730.0
+_shopify_sa_t,shopify.com,Marketing,2 years,0,730.0
+_shopify_uniq,shopify.com,Analytics,2 years,0,730.0
+_shopify_visit,shopify.com,Analytics,2 years,0,730.0
+_shopify_y,shopify.com,Analytics,2 years,0,730.0
+_y,shopify.com,Analytics,2 years,0,730.0
+tracked_start_checkout,shopify.com,Analytics,2 years,0,730.0
+ki_r,shopify.com,Analytics,2 years,0,730.0
+ki_t,shopify.com,Analytics,2 years,0,730.0
+_Brochure_session,shopify.com,Analytics,2 years,0,730.0
+shopify_pay_redirect,shopify.com,Functional,"30 minutes, 3w or 1y depending on value",0,0.020833333333333336
+cart_currency,shopify.com,Functional,14 days,0,14.0
+dynamic_checkout_shown_on_cart,shopify.com,Functional,30 minutes,0,0.020833333333333336
+keep_alive,shopify.com,Functional,14 weeks,0,98.0
+checkout_session_token,,Functional,3 weeks,1,21.0
+checkout_session_lookup,,Functional,3 weeks,0,21.0
+cart_ver,,Functional,2 weeks,0,14.0
+localization,,Functional,2 weeks,0,14.0
+locale_bar_accepted,,Functional,session,0,0.0
+_cmp_a,,Functional,1 day,0,1.0
+_shopify_country,,Functional,session,0,0.0
+_customer_account_shop_sessions,,Functional,30 days,0,30.0
+_secure_account_session_id,,Functional,30 Days,0,30.0
+_shopify_m,shopify.com,Functional,1 year,0,365.0
+_shopify_tm,shopify.com,Functional,30 minutes,0,0.020833333333333336
+_shopify_tw,shopify.com,Functional,2 weeks,0,14.0
+_storefront_u,shopify.com,Functional,1 minute,0,0.0006944444444444445
+customer_account_locale,shopify.com,Functional,1 year,0,365.0
+hide_shopify_pay_for_checkout,shopify.com,Functional,Session,0,0.0
+master_device_id,shopify.com,Functional,2 years,0,730.0
+previous_step,shopify.com,Functional,1 year,0,365.0
+discount_code,shopify.com,Functional,Session,0,0.0
+remember_me,shopify.com,Functional,1 Year,0,365.0
+shopify_pay,shopify.com,Functional,1 Year,0,365.0
+shop_pay_accelerated,shopify.com,Functional,1 Year,0,365.0
+checkout_prefill,shopify.com,Functional,5 minutes,0,0.0034722222222222225
+checkout_queue_token,shopify.com,Functional,1 Year,0,365.0
+checkout_worker_session,shopify.com,Functional,3 days,0,3.0
+checkout_session_token_,shopify.com,Functional,3 weeks,1,21.0
+identity-state,shopify.com,Functional,24 hours,0,1.0
+identity-state-,shopify.com,Functional,24 hours,1,1.0
+identity_customer_account_number,shopify.com,Functional,12 weeks,0,84.0
+card_update_verification_id,shopify.com,Functional,20 minutes,0,0.01388888888888889
+customer_account_new_login,shopify.com,Functional,24 hours,0,1.0
+customer_account_preview,shopify.com,Functional,7 days,0,7.0
+customer_payment_method,shopify.com,Functional,1 hour,0,0.041666666666666664
+customer_shop_pay_agreement,shopify.com,Functional,1 hour,0,0.041666666666666664
+pay_update_intent_id,shopify.com,Functional,20 minutes,0,0.01388888888888889
+profile_preview_token,shopify.com,Functional,5 minutes,0,0.0034722222222222225
+login_with_shop_finalize,shopify.com,Functional,5 minutes,0,0.0034722222222222225
+preview_theme,shopify.com,Functional,Session,0,0.0
+shopify-editor-unconfirmed-settings,shopify.com,Functional,16 hours,0,0.6666666666666666
+_shopify_d,,Analytics,Session,0,0.0
+shop_analytics,,Analytics,30 minutes,0,0.020833333333333336
+_shopify_sa_p,,Analytics,30 minutes,0,0.020833333333333336
+_shopify_ga,,Analytics,Session,0,0.0
+_shopify_essential,,Functional,1 year,0,365.0
+_shopify_essential_,,Functional,1 year,1,365.0
+__hs_opt_out,hubspot.com,Functional,13 months,0,390.0
+__hs_do_not_track,hubspot.com,Functional,13 months,0,390.0
+__hs_initial_opt_in,hubspot.com,Functional,7 days,0,7.0
+hs_ab_test,hubspot.com,Functional,session,0,0.0
+hs-messages-is-open,hubspot.com,Functional,30 minutes,0,0.020833333333333336
+hs-messages-hide-welcome-message,hubspot.com,Functional,1 day,0,1.0
+__hsmem,hubspot.com,Functional,1 year,0,365.0
+hs_langswitcher_choice,hubspot.com,Functional,2 years,0,730.0
+__hstc,hubspot.com,Marketing,13 months,0,390.0
+hubspotutk,hubspot.com,Marketing,13 months,0,390.0
+__hssc,hubspot.com,Marketing,30 minutes,0,0.020833333333333336
+__hssrc,hubspot.com,Marketing,session,0,0.0
+messagesUtk,hubspot.com,Marketing,13 months,0,390.0
+hubspotapi,hubspot.com,Marketing,7 days,0,7.0
+hubspotapi-prefs,hubspot.com,Functional,1 Year,0,365.0
+__hs_cookie_cat_pref,,Functional,6 months,0,180.0
+__hs_gpc_banner_dismiss,,Functional,180 days,0,180.0
+__hs_notify_banner_dismiss,,Functional,180 days,0,180.0
+vuid,vimeo.com,Analytics,1 minute,0,0.0006944444444444445
+Player,vimeo.com,Functional,1 minute,0,0.0006944444444444445
+continuous_play_v3,vimeo.com,Functional,2 years,0,730.0
+sd_identity,vimeo.com,Analytics,2 years,0,730.0
+sd_client_id,vimeo.com,Analytics,2 years,0,730.0
+__stripe_mid,stripe.com,Functional,1 year,0,365.0
+__stripe_sid,stripe.com,Functional,30 minutes,0,0.020833333333333336
+m,m.stripe.com,Functional,10 years,0,3650.0
+_gat_pro,snapwidget.com,Functional,24 hours,0,1.0
+woocommerce_cart_hash,woocommerce.com,Functional,session,0,0.0
+woocommerce_items_in_cart,woocommerce.com,Functional,session,0,0.0
+wp_woocommerce_session_,woocommerce.com,Functional,2 days,1,2.0
+woocommerce_recently_viewed,woocommerce.com,Functional,session,0,0.0
+store_notice,,Functional,session,1,0.0
+woocommerce_snooze_suggestions__,,Functional,2 days,1,2.0
+woocommerce_dismissed_suggestions__,,Functional,1 month,1,30.0
+tk_ai,,Functional,session,0,0.0
+sbjs_session,,Analytics,30 minutes,0,0.020833333333333336
+sbjs_udata,,Analytics,session,0,0.0
+sbjs_first,,Analytics,session,0,0.0
+sbjs_current,,Analytics,session,0,0.0
+sbjs_first_add,,Analytics,session,0,0.0
+sbjs_current_add,,Analytics,session,0,0.0
+sbjs_migrations,,Analytics,session,0,0.0
+edgebucket,reddit.com,Marketing,2 years,0,730.0
+initref,reddit.com,Marketing,session,0,0.0
+_rdt_uuid,,Marketing,90 days,0,90.0
+incap_ses_,,Functional,session,1,0.0
+nlbi_,,Functional,session,1,0.0
+visid_incap_,,Functional,1 year,1,365.0
+sp_t,spotify.com,Functional,2 months,0,60.0
+sp_landing,spotify.com,Functional,1 day,0,1.0
+anj,adnxs.com,Marketing,90 days,0,90.0
+uuid2,adnxs.com,Marketing,90 days,0,90.0
+usersync,.adnxs.com,Analytics,90 days,0,90.0
+icu,.adnxs.com,Marketing,90 days,0,90.0
+pses,,Analytics,Session,0,0.0
+sess,.adnxs.com,Functional,Session,0,0.0
+XANDR_PANID,.adnxs.com,Marketing,400 days,0,400.0
+cc-,,Functional,session,1,0.0
+pgid-org-,,Functional,session,1,0.0
+SecureSessionID-,,Functional,session,1,0.0
+CMSCookieLevel,,Functional,1 year,0,365.0
+CMSLandingPageLoaded,,Analytics,20 minutes,0,0.01388888888888889
+CMSPreferredCulture,,Functional,1 year,0,365.0
+CMSUserPage,,Analytics,20 minutes,0,0.01388888888888889
+CurrentContact,,Analytics,50 years,0,18250.0
+VisitorStatus,,Analytics,20 years,0,7300.0
+sc_at,snapchat.com,Marketing,1 year,0,365.0
+sc-a-nonce,snapchat.com,Marketing,1 year,0,365.0
+_scid,,Marketing,1 year,0,365.0
+_schn,,Marketing,1 day,0,1.0
+X-AB,,Functional,1 day,0,1.0
+_scid_r,,Marketing,13 months,0,390.0
+_vwo_uuid_v2,,Functional,1 year,0,365.0
+_vwo_uuid,,Functional,1 year,0,365.0
+_vis_opt_s,,Functional,100 days,0,100.0
+_vis_opt_test_cookie,,Functional,100 days,0,100.0
+_vis_opt_exp_,,Functional,100 days,1,100.0
+_vwo_sn,,Analytics,1 day,0,1.0
+_vwo_ds,,Analytics,2 months,0,60.0
+_vwo_referrer,,Analytics,session,0,0.0
+_vwo_ssm,dev.visualwebsiteoptimizer.com,Functional,10 years,0,3650.0
+zc_consent,,Functional,1 year,0,365.0
+zc_show,,Marketing,1 year,0,365.0
+zc_cu_exp,,Functional,1 year,0,365.0
+zc_loc,,Marketing,session,0,0.0
+uesign,salesiq.zoho.com,Functional,1 month,0,30.0
+wa_ul,whatsapp.com,Functional,session,0,0.0
+wa_lang_pref,whatsapp.com,Functional,6 days,0,6.0
+pa_rubicon_ts,prfct.co,Marketing,2 years,0,730.0
+pa_google_ts,prfct.co,Marketing,2 years,0,730.0
+pa_twitter_ts,prfct.co,Marketing,2 years,0,730.0
+pa_yahoo_ts,prfct.co,Marketing,2 years,0,730.0
+pa_openx_ts,prfct.co,Marketing,2 years,0,730.0
+pa_uid,prfct.co,Marketing,2 years,0,730.0
+mailmunch_second_pageview,,Marketing,1 year,0,365.0
+_mailmunch_visitor_id,,Marketing,1 year,0,365.0
+tPHG-PS,prf.hn,Marketing,1 year,0,365.0
+digitalAudience,digitalaudience.io,Marketing,Unlimited,0,
+has_js,,Functional,session,0,0.0
+_omappvs,,Marketing,1 day,0,1.0
+_omappvp,,Marketing,1 day,0,1.0
+_lfa,,Marketing,2 years,0,730.0
+SnapABugHistory,,Marketing,1 year,0,365.0
+SnapABugUserAlias,,Functional,1 year,0,365.0
+SnapABugVisit,,Functional,1 year,0,365.0
+SnapABugRef,,Marketing,1 year,0,365.0
+audience,spotxchange.com,Marketing,1 year,0,365.0
+yith_wcwl_session_,,Functional,29 days,0,29.0
+A3,.yahoo.com,Marketing,1 year,0,365.0
+APID,advertising.com,Marketing,1 month,0,30.0
+APIDTS,.yahoo.com,Marketing,1 day,0,1.0
+IDSYNC,.yahoo.com,Marketing,1 year,0,365.0
+A1,,Marketing,1 year,0,365.0
+A1S,,Marketing,1 year,0,365.0
+adaptv_unique_user_cookie,.yahoo.com,Marketing,1 year,0,365.0
+cmp,.yahoo.com,Marketing,1 year,0,365.0
+adsrcvw1,.yahoo.com,Marketing,1 year,0,365.0
+migrated2y,.yahoo.com,Marketing,1 year,0,365.0
+OTH,.yahoo.com,Marketing,1 year,0,365.0
+rtbData0,.yahoo.com,Marketing,2 years,0,730.0
+rxx,.yahoo.com,Marketing,1 year,0,365.0
+tearsheet,.yahoo.com,Marketing,30 minutes,0,0.020833333333333336
+unique_ad_source_impression,.yahoo.com,Marketing,30 days,0,30.0
+axids,.yahoo.com,Marketing,1 year,0,365.0
+GUC,.yahoo.com,Marketing,1 year,0,365.0
+trc_cookie_storage,.yahoo.com,Marketing,1 year,0,365.0
+tbla_id,.yahoo.com,Marketing,1 year,0,365.0
+INGRESSCOOKIE,,Functional,session,0,0.0
+AlteonP,,Functional,session,0,0.0
+cref,quantserve.com,Marketing,13 months,0,390.0
+mc,quantserve.com,Marketing,13 months,0,390.0
+d,quantserve.com,Marketing,13 months,0,390.0
+iutk,issuu.com,Marketing,10 years,0,3650.0
+cookielawinfo-checkbox-necessary,,Functional,11 months,0,330.0
+cookielawinfo-checkbox-non-necessary,,Functional,11 months,0,330.0
+viewed_cookie_policy,,Functional,11 months,0,330.0
+cookielawinfo-checkbox-marketing,,Functional,11 months,0,330.0
+cookielawinfo-checkbox-analytics,,Functional,11 months,0,330.0
+cookielawinfo-checkbox-performance,,Functional,11 months,0,330.0
+cookielawinfo-checkbox-others,,Functional,11 months,0,330.0
+cookielawinfo-checkbox-functional,,Functional,11 months,0,330.0
+cookielawinfo-checkbox-advertisement,,Functional,11 months,0,330.0
+cli_user_preference,,Functional,1 year,0,365.0
+cookielawinfo-checkbox-preferences,,Functional,1 year,0,365.0
+CookieLawInfoConsent,,Functional,1 year,0,365.0
+__qca,,Marketing,1 year,0,365.0
+stg_traffic_source_priority,,Analytics,30 minutes,0,0.020833333333333336
+stg_last_interaction,,Analytics,365 days,0,365.0
+stg_returning_visitor,,Analytics,365 days,0,365.0
+stg_externalReferrer,,Analytics,session,0,0.0
+_pk_id.,,Analytics,13 Months,1,390.0
+_pk_ses.,,Analytics,30 minutes,1,0.020833333333333336
+ppms_privacy_,,Analytics,12 months,1,360.0
+ppms_privacy_bar_,,Analytics,Session,1,0.0
+stg_fired__,,Analytics,Session,1,0.0
+stg_utm_campaign,,Analytics,Session,0,0.0
+stg_pk_campaign,,Analytics,Session,0,0.0
+_stg_optout,,Analytics,365 days,0,365.0
+stg_global_opt_out,,Analytics,365 days,0,365.0
+__sqra,,Functional,2 years,0,730.0
+__sqrb,,Functional,2 years,0,730.0
+__sqrc,,Functional,2 years,0,730.0
+nmstat,,Analytics,3 years,0,1095.0
+sp,,Analytics,1 year,0,365.0
+_sp_id.,,Analytics,2 years,1,730.0
+_sp_ses.,,Analytics,30 minutes,1,0.020833333333333336
+AUTH_SESSION_ID,,Functional,session,0,0.0
+KC_RESTART,,Functional,session,0,0.0
+KC_START,,Functional,session,0,0.0
+KEYCLOAK_IDENTITY,,Functional,session,0,0.0
+KEYCLOAK_LOCALE,,Functional,session,0,0.0
+KEYCLOAK_REMEMBER_ME,,Functional,1 year,0,365.0
+KEYCLOAK_SESSION,,Functional,session,0,0.0
+KC_STATE_CHECKER,,Functional,session,0,0.0
+KC_AUTH_STATE,,Functional,session,0,0.0
+AUTH_SESSION_ID_LEGACY,,Functional,session,0,0.0
+_abck,,Functional,session,0,0.0
+AKA_A2,,Functional,1 hour or longer,0,0.041666666666666664
+ak_bmsc,,Functional, 1 hour or longer,0,0.041666666666666664
+bm_sv,,Functional,1 hour or longer,0,0.041666666666666664
+CraftSessionId,,Functional,session,0,0.0
+ci_session,,Functional,session,0,0.0
+__lc_cid,livechatinc.com,Functional,3 years,0,1095.0
+__lc_cst,livechatinc.com,Functional,3 years,0,1095.0
+__lc2_cid,livechatinc.com,Functional,3 years,0,1095.0
+__lc2_cst,livechatinc.com,Functional,3 years,0,1095.0
+__livechat,livechatinc.com,Functional,3 years,0,1095.0
+BVBRANDID,network.bazaarvoice.com,Analytics,20 years,0,7300.0
+BVBRANDSID,network.bazaarvoice.com,Analytics,20 years,0,7300.0
+BVID,network.bazaarvoice.com,Marketing,365 days,0,365.0
+BVSID,network.bazaarvoice.com,Marketing,session,0,0.0
+_li_id,,Marketing,1 year,1,365.0
+_li_ses,,Marketing,1 year,1,365.0
+CAKEPHP,,Functional,1 hour,0,0.041666666666666664
+wp-wpml_current_language,,Functional,session,0,0.0
+_flowbox,,Functional,1 year,0,365.0
+acalltracker,,Marketing,30 days,0,30.0
+acalltrackersession,,Functional,session,0,0.0
+acalltrackerreferrer,,Analytics,60 minutes,0,0.04166666666666667
+excludecalltracking,,Functional,session,0,0.0
+acalltrackernumber,,Marketing,30 minutes,0,0.020833333333333336
+wordpress_google_apps_login,,Functional,session,0,0.0
+ckies_functional,,Functional,1 year,0,365.0
+ckies_necessary,,Functional,1 year,0,365.0
+ckies_performance,,Functional,1 year,0,365.0
+ckies_marketing,,Functional,1 year,0,365.0
+ClickAndChange,,Functional,session,0,0.0
+pll_language,,Functional,1 year,0,365.0
+browserupdateorg,,Functional,30 days,0,30.0
+TawkConnectionTime,,Functional,session,0,0.0
+tawkUUID,va.tawk.to,Analytics,10 years,0,3650.0
+TawkCookie,,Functional,session,0,0.0
+__tawkuuid,,Functional,10 years,0,3650.0
+stx_user_id,sharethrough.com,Marketing,1 year,0,365.0
+sqzl_abs,,Marketing,1 month,0,30.0
+sqzl_consent,,Functional,1 year,0,365.0
+sqzl_session_id,,Marketing,session,0,0.0
+sqzl_vw,,Marketing,1 year,0,365.0
+sqzllocal,,Marketing,1 year,0,365.0
+belco-anonymous-id,,Functional,1 year,0,365.0
+belco-cookies,,Functional,1 year,0,365.0
+ABTasty,,Analytics,13 months,0,390.0
+ABTastySession,,Analytics,session,0,0.0
+BCSessionID,,Marketing,1 year,0,365.0
+BCTempID,blueconic.net,Marketing,10 minutes,0,0.006944444444444445
+BCPermissionLevel,,Functional,1 year,0,365.0
+BCReferrerOverrule,blueconic.net,Marketing,1 year,0,365.0
+BCRefusedObjectives,blueconic.net,Marketing,1 year,0,365.0
+BCRevision,,Marketing,1 year,0,365.0
+BCTracking,,Marketing,10 seconds,0,0.00011574074074074073
+bc_tstgrp,,Marketing,1 year,0,365.0
+__adal_ca,,Marketing,6 months,0,180.0
+__adal_cw,,Marketing,7 days,0,7.0
+__adal_id,,Marketing,2 years,0,730.0
+__adal_ses,,Marketing,session,0,0.0
+Pastease.passive.activated,,Analytics,1 month,1,30.0
+Pastease.passive.chance,,Analytics,1 month,1,30.0
+AFFICHE_W,weborama.fr,Analytics,3 months,0,90.0
+matchadform,w55c.net,Marketing,29 days,0,29.0
+wfivefivec,w55c.net,Marketing,13 months,0,390.0
+UserID1,adfarm3.adition.com,Marketing,180 days,0,180.0
+arcki2,audrte.com,Marketing,14 days,1,14.0
+arcki2_adform,audrte.com,Marketing,14 days,0,14.0
+arcki2_ddp,audrte.com,Marketing,14 days,0,14.0
+_sn_a,,Analytics,1 year,0,365.0
+_sn_m,,Marketing,1 year,0,365.0
+_sn_n,,Functional,1 year,0,365.0
+apbct_antibot,,Functional,session,0,0.0
+ct_check_js,,Functional,session,0,0.0
+ct_fkp_timestamp,,Functional,session,0,0.0
+ct_has_scrolled,,Functional,session,0,0.0
+ct_pointer_data,,Functional,session,0,0.0
+ct_ps_timestamp,,Functional,session,0,0.0
+ct_timezone,,Functional,Session,0,0.0
+apbct_cookies_test,,Functional,Session,0,0.0
+apbct_,,Functional,Session,1,0.0
+ct_,,Functional,Session,1,0.0
+ct_sfw_,,Functional,Session,0,0.0
+spbc_cookies_test,,Functional,Session,0,0.0
+spbc_firewall_pass_key,,Functional,Session,0,0.0
+spbc_is_logged_in,,Functional,Session,0,0.0
+spbc_2fa_passed,,Functional,Session,0,0.0
+spbc_timer,,Functional,Session,0,0.0
+spbc_log_id,,Functional,Session,0,0.0
+__kla_id,,Marketing,2 years,0,730.0
+__trf.src,,Marketing,1 year,0,365.0
+_ALGOLIA,,Analytics,365 days,0,365.0
+_tt_enable_cookie,,Marketing,389 days,0,389.0
+_ttp,,Marketing,389 days,0,389.0
+MONITOR_WEB_ID,mon-va.byteoversea.com,Marketing,3 months,0,90.0
+msToken,tiktok.com,Marketing,9 days,0,9.0
+ttwid,tiktok.com,Marketing,1 year,0,365.0
+ttcsid,tiktok.com,Marketing,1 year,1,365.0
+ahoy_visit,,Analytics,239 days,0,239.0
+ahoy_visitor,,Analytics,239 days,0,239.0
+auth0,,Functional,session,0,0.0
+auth0_compat,,Functional,session,0,0.0
+auth0-mf,,Functional,session,0,0.0
+auth0-mf_compat,,Functional,session,0,0.0
+did,,Functional,session,0,0.0
+did_compat,,Functional,session,0,0.0
+__txn_,,Functional,session,1,0.0
+atidvisitor,,Analytics,"6 months by default, modifiable",0,180.0
+atuserid,,Analytics,"13 months by default, modifiable",0,390.0
+ja_purity_tpl,,Functional,355 days,0,355.0
+ja_purity_ii_tpl,,Functional,355 days,0,355.0
+BIGipServer,,Functional,Unknown,1,
+active_template::,,Functional,2 days,1,2.0
+ezds,,Functional,1 year,0,365.0
+ezoab_,,Functional,2 hours,1,0.08333333333333333
+ezoadgid_,,Analytics,30 minutes,1,0.020833333333333336
+ezohw,,Functional,1 year,0,365.0
+ezopvc_,,Analytics,30 minutes,1,0.020833333333333336
+ezoref_,,Analytics,2 hours,1,0.08333333333333333
+ezostid_,,Functional,Unknown,1,
+ezosuigeneris,,Marketing,1 year,1,365.0
+ezosuibasgeneris-1,,Marketing,1 year,0,365.0
+ezouid_,,Analytics,Unknown,1,
+ezovid_,,Analytics,30 minutes,1,0.020833333333333336
+ezovuuid_,,Analytics,30 minutes,1,0.020833333333333336
+ezovuuidtime_,,Analytics,2 days,1,2.0
+ezux_et_,,Analytics,Unknown,1,
+ezux_ifep_,,Analytics,Unknown,1,
+ezux_lpl_,,Analytics,Unknown,1,
+ezux_tos_,,Analytics,Unknown,1,
+ezoawesome_,,Functional,Unknown,1,
+easysize_button_loaded_for_user,,Functional,session,0,0.0
+swym-email,,Functional,1 year,0,365.0
+swym-session-id,,Functional,30 mins,0,
+swym-pid,,Functional,1 year,0,365.0
+swym-swymRegid,,Functional,1 year,0,365.0
+swym-cu_ct,,Functional,30 mins,0,
+swym-o_s,,Functional,1 year,0,365.0
+swym-instrumentMap,,Functional,30 mins,0,
+swym-ol_ct,,Functional,30 mins,0,
+swym-v-ckd,,Functional,1 year,0,365.0
+swym-tpermts,,Functional,1 year,0,365.0
+swym-u_pref,,Functional,1 year,0,365.0
+swym-weml,,Functional,1 year,0,365.0
+enforce_policy,paypal.com,Functional,1 year,0,365.0
+x-pp-s,paypal.com,Functional,session,0,0.0
+ts,paypal.com,Functional,3 years,0,1095.0
+ts_c,paypal.com,Functional,3 years,0,1095.0
+tsrce,paypal.com,Functional,session,0,0.0
+nsid,paypal.com,Functional,session,0,0.0
+X-PP-SILOVER,paypal.com,Functional,30 minutes,0,0.020833333333333336
+X-PP-L7,paypal.com,Functional,session,0,0.0
+l7_az,paypal.com,Functional,1 day,0,1.0
+SERVERID,,Functional,session,0,0.0
+v_usr,e-volution.ai,Marketing,13 days,0,13.0
+idsync-bsw-uid-s,live.streamtheworld.com,Marketing,6 days,0,6.0
+done_redirects,onaudience.com,Marketing,1 day,1,1.0
+vidoomy-uids,vidoomy.com,Marketing,1 year,0,365.0
+bbuserid,,Functional,Unknown,0,
+bbpassword,,Functional,Unknown,0,
+bbsessionhash,,Functional,Session,0,0.0
+bbcpsessionhash,,Functional,Session,0,0.0
+bbnp_notices_displayed,,Functional,1 year,0,365.0
+bbsitebuilder_active,,Functional,Unknown,0,
+bblastactivity,,Functional,1 year,0,365.0
+bblastvisit,,Functional,1 year,0,365.0
+viewer_token,csync.loopme.me,Marketing,31 days,0,31.0
+wires,,Functional,session,0,0.0
+wires_challenge,,Functional,30 days,0,30.0
+ab.storage.userId.,,Functional,Unknown,1,
+ab.storage.sessionId.,,Analytics,Session,1,0.0
+ab.storage.deviceId.,,Analytics,Unknown,1,
+ab.optOut,,Functional,Unknown,0,
+ab._gd,,Functional,Unknown,0,
+devicePixelRatio,,Functional,1 year,0,365.0
+tk_qs,,Analytics,30 minutes,0,0.020833333333333336
+tk_lr,,Marketing,1 year,0,365.0
+tk_or,,Marketing,5 Years,0,1825.0
+tk_r3d,,Analytics,3 days,0,3.0
+tk_tc,,Analytics,session,0,0.0
+wp-settings-,,Functional,1 Year,1,365.0
+wporg_logged_in,,Functional,"14 days if you select “Remember Me” when logging in. Otherwise, Session.",0,0.0
+wporg_sec,,Functional,"14 days if you select “Remember Me” when logging in. Otherwise, Session.",0,0.0
+wporg_locale,,Functional,1 year,0,365.0
+welcome-,,Functional,permanent,1,
+showComments,,Functional,10 years,0,3650.0
+trac_form_token,,Functional,session,0,0.0
+trac_session,,Functional,90 days,0,90.0
+codexToken,,Functional,6 months,0,180.0
+codexUserId,,Functional,6 months,0,180.0
+codexUserName,,Functional,6 months,0,180.0
+camptix_client_stats,,Analytics,1 year,0,365.0
+wp-saving-post,,Functional,1 day,0,1.0
+comment_author_,,Functional,347 days,1,347.0
+comment_author_url_,,Functional,347 days,1,347.0
+wp-postpass_,,Functional,10 days,1,10.0
+wp-settings-time-,,Functional,1 year,1,365.0
+tix_view_token,,Functional,2 days,0,2.0
+jetpackState,,Functional,session,0,0.0
+jpp_math_pass,,Functional,session,0,0.0
+stnojs,,Functional,2 days,0,2.0
+wordpress_logged_in_,,Functional,session,1,0.0
+cookiefirst-consent,,Functional,1 year,0,365.0
+_iub_cs-,,Functional,1 year,1,365.0
+didomi_token,,Functional,1 year,0,365.0
+euconsent-v2,,Functional,1 year,0,365.0
+_global_lucky_opt_out,,Functional,10 years,0,3650.0
+_lo_np_,,Functional,30 days,1,30.0
+_lo_bn,,Functional,30 days,0,30.0
+_lo_cid,,Functional,Session,0,0.0
+_lo_uid,,Analytics,2 years,0,730.0
+_lo_rid,,Analytics,30 minutes,0,0.020833333333333336
+_lo_v,,Analytics,1 year,0,365.0
+__lotl,,Analytics,180 days,0,180.0
+__lotr,,Analytics,180 days,0,180.0
+axeptio_authorized_vendors,,Functional,1 year,0,365.0
+axeptio_cookies,,Functional,1 year,0,365.0
+axeptio_all_vendors,,Functional,1 year,0,365.0
+borlabs-cookie,,Functional,1 year,0,365.0
+osano_consentmanager,,Functional,1 year,0,365.0
+osano_consentmanager_expdate,,Functional,1 year,0,365.0
+osano_consentmanager_uuid,,Functional,1 year,0,365.0
+cookieconsent_status,,Functional,1 year,0,365.0
+cookieconsent_page,,Functional,session,0,0.0
+__cmpconsent,,Functional,1 year,1,365.0
+__cmpiab,,Functional,1 year,1,365.0
+__cmpcvc,,Functional,1 year,1,365.0
+__cmpcpc,,Functional,1 year,1,365.0
+__cmpccc,,Functional,1 year,1,365.0
+__cmpwel,,Functional,1 year,1,365.0
+__cmpiuid,,Functional,1 year,0,365.0
+__cmpccx,,Functional,1 year,0,365.0
+__cmpcc,,Functional,1 year,0,365.0
+__cmpfcc,,Functional,1 year,0,365.0
+__cmpld,,Functional,1 year,0,365.0
+__cmpccpausps,,Functional,1 year,1,365.0
+hu-consent,,Functional,1 month,0,30.0
+complianz_policy_id,,Functional,1 year,0,365.0
+complianz_consent_status,,Functional,1 year,0,365.0
+cmplz_marketing,,Functional,1 year,0,365.0
+cmplz_statistics,,Functional,1 year,0,365.0
+cmplz_preferences,,Functional,1 year,0,365.0
+cmplz_functional,,Functional,1 year,0,365.0
+cmplz_stats,,Functional,1 year,0,365.0
+cmplz_choice,,Functional,1 year,0,365.0
+cmplz_id,,Functional,1 year,0,365.0
+cmplz_user_data,,Functional,1 year,0,365.0
+cmplz_saved_services,,Functional,1 year,0,365.0
+cmplz_consented_services,,Functional,1 year,0,365.0
+cmplz_policy_id,,Functional,1 year,0,365.0
+cmplz_saved_categories,,Functional,1 year,0,365.0
+cmplz_banner-status,,Functional,1 year,0,365.0
+cookie_notice_accepted,,Functional,3 months,0,90.0
+moove_gdpr_popup,,Functional,1 year,0,365.0
+__tlbcpv,,Functional,1 year,0,365.0
+__tltpl_,,Functional,1 year,1,365.0
+__tluid,,Functional,1 year,0,365.0
+__stid,sharethis.com,Analytics,1 year,0,365.0
+__stidv,sharethis.com,Marketing,10 years,0,3650.0
+pubconsent,sharethis.com,Functional,13 months,1,390.0
+st_optout,sharethis.com,Functional,10 years,0,3650.0
+pxcelBcnLcy,sharethis.com,Analytics,session,0,0.0
+pxcelAcc3PC,,Functional,1 day,0,1.0
+pxcelPage,sharethis.com,Analytics,1 year,1,365.0
+usprivacy,,Functional,session,1,0.0
+fpestid,,Functional,13 months,0,390.0
+khaos,rubiconproject.com,Marketing,1 year,0,365.0
+audit,rubiconproject.com,Marketing,1 year,0,365.0
+put_,rubiconproject.com,Marketing,1 month,1,30.0
+rpb,rubiconproject.com,Marketing,1 month,0,30.0
+rpx,rubiconproject.com,Marketing,1 month,0,30.0
+c,rubiconproject.com,Marketing,1 month,0,30.0
+khaos_p,.rubiconproject.com,Marketing,1 year,0,365.0
+audit_p,.rubiconproject.com,Marketing,1 year,0,365.0
+apiDomain_,gigya.com,Marketing,12 months,1,360.0
+gac_,,Functional,session,1,0.0
+_gig_APIProxy_enabled,,Functional,session,0,0.0
+gig_bootstrap_,gigya.com,Marketing,12 months,1,360.0
+gig_canary,,Functional,12 months,0,360.0
+gig_canary_3,,Functional,12 months,1,360.0
+_gig_email,,Marketing,12 months,0,360.0
+gig_canary_ver,,Functional,12 months,1,360.0
+gig_hasGmid,gigya.com,Marketing,12 months,0,360.0
+_gig_llu,gigya.com,Marketing,12 months,0,360.0
+_gig_llp,gigya.com,Marketing,12 months,0,360.0
+glt_,,Functional,12 months,1,360.0
+_gig_lt,,Functional,12 months,0,360.0
+gig_last_ver_,,Functional,12 months,1,360.0
+gig_loginToken_,gigya.com,Functional,12 months,1,360.0
+_gig_shareUI_cb_,,Functional,12 months,1,360.0
+_gig_shareUI_lastUID,,Marketing,12 months,0,360.0
+_gigRefUid_,,Marketing,12 months,1,360.0
+gig_toggles,,Functional,session,0,0.0
+gig3pc,,Functional,2 days,0,2.0
+gig3pctest,,Functional,session,0,0.0
+glnk,,Functional,session,0,0.0
+gmid,,Marketing,12 months,0,360.0
+gst,,Functional,30 Minutes,0,0.020833333333333336
+GSLM_,,Functional,session,1,0.0
+hasGmid,gigya.com,Marketing,13 months,0,390.0
+SAML_,gigya.com,Functional,12 months,1,360.0
+gltexp_,,Functional,session,1,0.0
+_gig_,,Marketing,12 months,1,360.0
+ua_,,Functional,1 day,1,1.0
+ucid,,Marketing,13 months,0,390.0
+ozone_uid,the-ozone-project.com,Marketing,90 days,0,90.0
+mc_cid,,Analytics,14 days,0,14.0
+mc_eid,,Analytics,14 days,0,14.0
+mc_landing_site,,Analytics,14 days,0,14.0
+_BEAMER_FIRST_VISIT_,hotjar.com,Marketing,3000 days,1,3000.0
+_BEAMER_USER_ID_,hotjar.com,Marketing,300 days,1,300.0
+_BEAMER_DATE_,hotjar.com,Marketing,300 days,1,300.0
+_BEAMER_LAST_POST_SHOWN_,hotjar.com,Marketing,300 days,1,300.0
+_BEAMER_FILTER_BY_URL_,hotjar.com,Marketing,20 minutes,1,0.01388888888888889
+adhese2,ads-[account].adhese.com,Analytics,30 days,0,30.0
+cap,ads-[account].adhese.com,Marketing,30 days,1,30.0
+pubmatic_uid,.adhese.com,Marketing,7 days,0,7.0
+improvedigital_uid,.adhese.com,Marketing,7 days,0,7.0
+rubicon_uid,.adhese.com,Marketing,7 days,0,7.0
+adform_uid,.adhese.com,Marketing,7 days,0,7.0
+appnexus_uid,.adhese.com,Marketing,7 days,0,7.0
+triplelift_uid,.adhese.com,Marketing,7 days,0,7.0
+adheseCustomer,.adhese.com,Marketing,7 days,0,7.0
+pmaAuth-,,Functional,session,1,0.0
+phpMyAdmin,,Functional,session,0,0.0
+pmaUser-,,Functional,30 days,1,30.0
+pma_lang,,Functional,30 days,0,30.0
+PLESKSESSID,,Functional,session,0,0.0
+plesk-items-per-page,,Functional,session,0,0.0
+plek-list-type,,Functional,session,0,0.0
+plesk-sort-dir,,Functional,session,0,0.0
+plesk-sort-field,,Functional,session,0,0.0
+sites-active-list-state-collapsed,,Functional,session,0,0.0
+lists-state,,Functional,session,0,0.0
+fe_typo_user,,Functional,session,0,0.0
+be_typo_user,,Functional,session,0,0.0
+Typo3InstallTool,,Functional,session,0,0.0
+be_lastLoginProvider,,Functional,session,0,0.0
+KelkooID,kelkoogroup.net,Marketing,1 year,0,365.0
+_cio,,Marketing,1 day,0,1.0
+_cioid,,Marketing,1 year,0,365.0
+_cioanonid,,Marketing,1 year,0,365.0
+cioFT,,Marketing,1 year,0,365.0
+cioLT,,Marketing,1 year,0,365.0
+_chartbeat,,Analytics,30 days,1,30.0
+_SUPERFLY_nosample,,Analytics,1 hour,0,0.041666666666666664
+Datadome,,Functional,1 year,0,365.0
+TXCSDMN_,tappx.com,Marketing,1 month,1,30.0
+TXCD,tappx.com,Marketing,1 month,0,30.0
+rai-pltn-pl-,richaudience.com,Marketing,1 day,1,1.0
+avcid-,richaudience.com,Marketing,90 days,1,90.0
+pdid,richaudience.com,Marketing,1 month,0,30.0
+data-,contextual.media.net,Marketing,1 year,1,365.0
+visitor-id,contextual.media.net,Marketing,1 year,0,365.0
+gdpr_status,contextual.media.net,Marketing,6 months,0,180.0
+mnet_session_depth,,Marketing,Session,0,0.0
+_pbjs_userid_consent_data,,Functional,30 days,0,30.0
+DotomiUser,dotomi.com,Marketing,13 months,0,390.0
+cjae,dotomi.com,Marketing,1 month,0,30.0
+DotomiStatus,dotomi.com,Marketing,5 years,0,1825.0
+DotomiSession_,dotomi.com,Marketing,session,1,0.0
+DotomiSync,dotomi.com,Marketing,1 year,0,365.0
+dtm_token,,Marketing,13 months,0,390.0
+dtm_token_exp,,Marketing,session,0,0.0
+dtm_tcdata,,Marketing,1 day,0,1.0
+dtm_tcdata_exp,,Marketing,session,0,0.0
+dtm_token_sc,,Marketing,13 months,0,390.0
+dtm_user_id,,Marketing,13 months,0,390.0
+dtm_user_id_sc,,Marketing,13 months,0,390.0
+dtm_gdpr_delete,dotomi.com,Marketing,30 days,0,30.0
+dtm_gpc_optout,dotomi.com,Marketing,30 days,0,30.0
+pluto2,fastclick.net,Marketing,13 months,0,390.0
+pluto,fastclick.net,Marketing,13 months,0,390.0
+fastclick,fastclick.net,Functional,10 years,0,3650.0
+svid,mediaplex.com,Marketing,13 months,0,390.0
+rts,mediaplex.com,Marketing,13 months,0,390.0
+lhc_per,,Functional,180 days,0,180.0
+lhc_ldep,,Functional,Unknown,0,
+lhc_ses,,Functional,session,0,0.0
+_ym_metrika_enabled,,Analytics,60 minutes,0,0.04166666666666667
+_ym_isad,,Analytics,2 days,0,2.0
+_ym_uid,,Analytics,1 year,0,365.0
+_ym_d,,Analytics,1 year,0,365.0
+yabs-sid,.yandex.ru,Analytics,session,0,0.0
+_ym_debug,.yandex.ru,Functional,session,0,0.0
+_ym_visorc_,.yandex.ru,Analytics,30 minutes,1,0.020833333333333336
+_ym_hostIndex,.yandex.ru,Functional,1 day,0,1.0
+yandexuid,.yandex.ru,Analytics,"1 year (in some countries, the period may be longer)",0,365.0
+yuidss,.yandex.ru,Analytics,"1 year (in some countries, the period may be longer)",0,365.0
+ymex,.yandex.ru,Analytics,1 year ,0,365.0
+usst,.yandex.ru,Analytics,1 year,0,365.0
+is_gdpr_b,.yandex.ru,Analytics,1 year,0,365.0
+is_gdpr,.yandex.ru,Analytics,1 year,0,365.0
+yabs-vdrf,.yandex.ru,Analytics,5 days,0,5.0
+bh,.yandex.ru,Analytics,1 Year,0,365.0
+_yasc,.yandex.ru,Analytics,10 Years,0,3650.0
+yashr,.yandex.ru,Analytics,1 Year,0,365.0
+_KMPage,,Functional,1 day,1,1.0
+_KnowledgePageDispatcher,,Functional,session,1,0.0
+_KnowledgePageFilter,,Functional,session,1,0.0
+_KnowledgePageFilterArticleArticleType,,Functional,session,1,0.0
+_KnowledgePageFilterArticlePublishStatus,,Functional,session,1,0.0
+_KnowledgePageFilterArticleValidationStatus,,Functional,session,1,0.0
+_KnowledgePageFilterLanguage,,Functional,session,1,0.0
+_KnowledgePageFilterMyDraftArticleType,,Functional,session,1,0.0
+_KnowledgePageFilterMyDraftPublishStatus,,Functional,session,1,0.0
+_KnowledgePageFilterMyDraftValidationStatus,,Functional,session,1,0.0
+_KnowledgePageSortFieldArticle,,Functional,session,1,0.0
+_KnowledgePageSortFieldMyDraft,,Functional,session,1,0.0
+_spring_KmMlAnyoneDraftArticlesList,,Functional,1 day,1,1.0
+_spring_KmMlArchivedArticlesList,,Functional,1 day,1,1.0
+_spring_KmMlMyDraftArticlesList,,Functional,1 day,1,1.0
+_spring_KmMlMyDraftTranslationsList,,Functional,1 day,1,1.0
+_spring_KmMlPublishedArticlesList,,Functional,1 day,1,1.0
+_spring_KmMlPublishedTranslationsList,,Functional,1 day,1,1.0
+_sid,,Functional,session,1,0.0
+activeView,,Functional,session,0,0.0
+apex__EmailAddress,,Marketing,1 year,0,365.0
+auraBrokenDefGraph,,Analytics,1 week,0,7.0
+autocomplete,,Functional,60 days,0,60.0
+BAYEAX_BROWSER,,Functional,session,0,0.0
+calViewState,,Analytics,session,0,0.0
+caPanelState,,Functional,session,0,0.0
+renderCtx,salesforce.com,Functional,session,0,0.0
+pctrk,salesforce.com,Analytics,session,0,0.0
+force-stream,salesforce.com,Functional,3 hours,0,0.125
+sfdc-stream,salesforce.com,Functional,3 hours,0,0.125
+BrowserId_sec,salesforce.com,Functional,1 year,0,365.0
+force-proxy-stream,salesforce.com,Functional,3 hours,0,0.125
+BrowserId,salesforce.com,Functional,1 year,0,365.0
+QCQQ,salesforce.com,Functional,session,0,0.0
+sid_Client,salesforce.com,Functional,session,0,0.0
+rsid,salesforce.com,Functional,session,0,0.0
+rsid2,salesforce.com,Functional,session,0,0.0
+RRetURL,salesforce.com,Functional,session,0,0.0
+RRetURL2,salesforce.com,Functional,session,0,0.0
+alohaEpt,salesforce.com,Functional,90 sec,0,
+clientSrc,salesforce.com,Functional,session,0,0.0
+oinfo,salesforce.com,Marketing,3 months,0,90.0
+expid_,salesforce.com,Marketing,session,1,0.0
+oid,salesforce.com,Functional,2 years,0,730.0
+CookieConsentPolicy,salesforce.com,Functional,1 year,1,365.0
+_kuid_,krxd.net (3rd party),Marketing,6 months,0,180.0
+visitor_id,,Marketing,1 year,1,365.0
+cookieSettingVerified,,Functional,session,0,0.0
+cordovaVersion,,Functional,session,0,0.0
+cqcid,,Functional,1 year,0,365.0
+csssid,,Functional,session,0,0.0
+csssid_Client,,Functional,session,0,0.0
+disco,,Functional,session,0,0.0
+FedAuth,,Functional,session,0,0.0
+gTalkCollapsed,,Functional,1 year,0,365.0
+guest_uuid_essential_,,Functional,1 year,1,365.0
+hideDevelopmentTools,,Functional,session,0,0.0
+hideFilesWarningModal,,Functional,50 years,0,18250.0
+hideIdentityDialog,,Functional,1 year,0,365.0
+ideaToggle,,Functional,session,0,0.0
+inst,,Functional,session,0,0.0
+iotcontextsplashdisable,,Functional,10 years,0,3650.0
+lastlist,,Functional,session,0,0.0
+liveagent_invite_rejected_,,Functional,session,0,0.0
+liveagent_sid,,Functional,session,0,0.0
+lloopch_loid,,Functional,1 year,0,365.0
+login,,Functional,60 Days,0,60.0
+pc-unit,,Functional,1 year,0,365.0
+PreferredLanguage,,Functional,1 year,0,365.0
+promptTestMod,,Functional,30 days,0,30.0
+redirectionWarning,,Functional,1 year,0,365.0
+schgtclose,,Functional,session,0,0.0
+sfdc_lv2,,Functional,1 year,0,365.0
+showNewBuilderWarningMessage,,Functional,100 years,0,36500.0
+ssostartpage,,Functional,1 year,0,365.0
+SUCSP,,Functional,session,0,0.0
+SUPRM,,Functional,session,0,0.0
+t,,Functional,session,0,0.0
+useStandbyUrl,,Functional,session,0,0.0
+webact,,Functional,1 year,0,365.0
+WelcomePanel,,Functional,1 day,0,1.0
+__Host-ERIC_PROD-,,Functional,Session,1,0.0
+SetupDomainProbePassed,,Functional,Session,0,0.0
+igodigitalstdomain,,Marketing,1 hour,0,0.041666666666666664
+igodigitalst_,,Marketing,1 hour,1,0.041666666666666664
+igodigitaltc2,,Marketing,10 years,0,3650.0
+cookieyesID,,Functional,1 year,0,365.0
+cky-consent,,Functional,1 year,0,365.0
+cookieyes-necessary,,Functional,1 year,0,365.0
+cookieyes-functional,,Functional,1 year,0,365.0
+cookieyes-analytics,,Functional,1 year,0,365.0
+cookieyes-advertisement,,Functional,1 year,0,365.0
+cookieyes_privacy_policy_generator_session,,Functional,2 hours,0,0.08333333333333333
+cookieyes_session,,Functional,2 hours,0,0.08333333333333333
+cky-action,,Functional,1 year,0,365.0
+cookieyes-performance,,Functional,1 year,0,365.0
+cookieyes-consent,,Functional,1 year,0,365.0
+tv_U,tremorhub.com,Marketing,30 days,1,30.0
+tvid,tremorhub.com,Marketing,1 year,0,365.0
+JSESSIONID,,Functional,session,1,0.0
+SSLB,,Functional,2 years,0,730.0
+SSPV,,Functional,1 year,0,365.0
+SSRT,,Functional,1 year,0,365.0
+SSSC,,Functional,1 year,0,365.0
+ep201,,Functional,30 minutes,0,0.020833333333333336
+ep202,,Functional,1 year,0,365.0
+RP_,,Functional,90 days,1,90.0
+sso_user,,Functional,90 days,0,90.0
+CX_,,Functional,1 year,1,365.0
+P_,,Functional,1 year,1,365.0
+sm_ir,,Functional,Session,0,0.0
+_splunk_rum_sid,,Functional,15 minutes,0,0.010416666666666668
+sm_rec,,Functional,Session,0,0.0
+RE_,,Functional,Session,1,0.0
+REPID_,,Functional,Session,1,0.0
+usbls,,Marketing,session,0,0.0
+xf_consent,,Functional,1 year,0,365.0
+xf_dbWriteForced,,Functional,1 year,0,365.0
+xf_inline_mod_,,Functional,1 year,1,365.0
+xf_language_id,,Functional,1 year,0,365.0
+xf_ls,,Functional,1 year,0,365.0
+xf_notice_dismiss,,Functional,1 year,0,365.0
+xf_push_notice_dismiss,,Functional,1 year,0,365.0
+xf_push_subscription_updated,,Functional,1 year,0,365.0
+xf_session,,Functional,session,0,0.0
+xf_style_id,,Functional,1 year,0,365.0
+xf_tfa_trust,,Functional,45 days,0,45.0
+xf_toggle,,Functional,1 year,0,365.0
+xf_user,,Functional,1 year,0,365.0
+xf_emoji_usage,,Functional,session,0,0.0
+xf_from_search,,Functional,session,0,0.0
+sailthru_content,,Marketing,1 year,0,365.0
+sailthru_pageviews,,Marketing,30 minutes,0,0.020833333333333336
+sailthru_visitor,,Marketing,1 year,0,365.0
+IMRID,imrworldwide.com,Marketing,390 days,0,390.0
+ud,exelator.com,Marketing,119 days,0,119.0
+udo,exelator.com,Marketing,119 days,0,119.0
+EE,exelator.com,Marketing,119 days,0,119.0
+i00,ioam.de,Marketing,1 year,0,365.0
+CookieScriptConsent,,Functional,6 months,0,180.0
+rack.session,,Functional,session,0,0.0
+pa_user,,Analytics,13 months,0,390.0
+xbc,,Functional,2 years,0,730.0
+__tbc,,Functional,2 years,0,730.0
+__pls,,Functional,2 years,0,730.0
+__tac,,Functional,90 days,0,90.0
+_pcus,,Marketing,2 years,0,730.0
+cX_P,,Analytics,13 months,0,390.0
+cX_G,,Marketing,13 months,0,390.0
+gckp,,Marketing,12 months,0,360.0
+pnespsdk_visitor,,Analytics,12 months,0,360.0
+pnespsdk_push_subscription_added,,Analytics,12 months,0,360.0
+pnespsdk_pnespid,,Marketing,12 months,0,360.0
+pnespsdk_ssn,,Functional,session,0,0.0
+__utp,,Functional,2 years,0,730.0
+__pil,,Functional,30 days,0,30.0
+__pid,,Functional,30 days,0,30.0
+__idr,,Functional,30 days,0,30.0
+__eea,,Functional,30 days,0,30.0
+__code,,Functional,session,0,0.0
+__bid,tinypass.com,Functional,1 year,0,365.0
+__ut,,Functional,2 years,0,730.0
+__pvi,,Analytics,1 day,0,1.0
+__pat,,Analytics,30 days,0,30.0
+__pnahc,,Functional,90 days,0,90.0
+LANG,tinypass.com,Functional,1500 days,0,1500.0
+LANG_CHANGED,tinypass.com,Functional,1 day,0,1.0
+_pctx,,Functional,13 months,0,390.0
+_pprv,,Functional,13 months,0,390.0
+_pcid,,Functional,13 months,0,390.0
+DotMetrics.SessionCookieTemp,.dotmetrics.net,Analytics,Session,0,0.0
+DotMetrics.UniqueUserIdentityCookie,.dotmetrics.net,Analytics,Session,0,0.0
+DotMetrics.DeviceKey,.dotmetrics.net,Analytics,Session,0,0.0
+DotMetrics.SessionCookieTempTimed,.dotmetrics.net,Analytics,Session,0,0.0
+ki_s,qualaroo.com,Marketing,5 years,0,1825.0
+ki_u,qualaroo.com,Marketing,5 years,0,1825.0
+barometric[cuid],trkn.us,Marketing,1 year,0,365.0
+barometric[idfa],trkn.us,Marketing,10 seconds,0,0.00011574074074074073
+__gfp_64b,.gemius.pl,Analytics,13 months,0,390.0
+__gfp_s_64b,.gemius.pl,Analytics,13 months,0,390.0
+Gdyn,.gemius.pl,Analytics,13 months,0,390.0
+opt_out,postrelease.com,Marketing,1 year,0,365.0
+visitor,postrelease.com,Marketing,1 year,0,365.0
+tp,.ml314.com,Marketing,14 days,0,14.0
+lkqdid,lkqd.net,Marketing,1 year,0,365.0
+lkqdidts,lkqd.net,Marketing,1 year,0,365.0
+33x_ps,.33across.com,Marketing,1 year,0,365.0
+COOKIELAW_ADS,,Functional,1 year,0,365.0
+COOKIELAW_SOCIAL,,Functional,1 year,0,365.0
+COOKIELAW_STATS,,Functional,1 year,0,365.0
+COOKIELAW,,Functional,1 year,0,365.0
+dm_timezone_offset,,Analytics,15 days,0,15.0
+dm_last_visit,,Analytics,1 year,0,365.0
+dm_total_visits,,Analytics,1 year,0,365.0
+dm_last_page_view,,Analytics,1 year,0,365.0
+dm_this_page_view,,Analytics,1 year,0,365.0
+CookieControl,,Functional,3 months,0,90.0
+HACIVICLB,,Functional,Session,0,0.0
+HACIVIC,,Functional,Session,0,0.0
+HAAPPLB,,Functional,Session,0,0.0
+intercom-id-,,Analytics,9 months,1,270.0
+intercom-session-,,Analytics,1 week,1,7.0
+intercom-device-id-,,Analytics,9 months,1,270.0
+mp_,,Analytics,1 year,1,365.0
+pvc_visits[0],,Analytics,1 day,0,1.0
+client_bslstaid,,Analytics,540 days,0,540.0
+client_bslstmatch,,Analytics,1 day,0,1.0
+client_bslstsid,,Analytics,1 day,0,1.0
+client_bslstuid,,Analytics,540 days,0,540.0
+CGISESSID,,Functional,session,0,0.0
+vglnk.Agent.p,disqus.com,Marketing,1 year,0,365.0
+vglnk.PartnerRfsh.p,disqus.com,Marketing,1 year,0,365.0
+deuxesse_uxid,twiago.com,Marketing,29 days,0,29.0
+pid_short,xplosion.de,Marketing,1 year,0,365.0
+pid_signature,xplosion.de,Marketing,1 year,0,365.0
+ep,xplosion.de,Marketing,1 year,0,365.0
+_pangle,analytics.pangle-ads.com,Marketing,13 months,0,390.0
+u,t.tailtarget.com,Marketing,1 year,0,365.0
+_ssc,t.tailtarget.com,Marketing,1 day,0,1.0
+NSC_,,Functional,12 hours,1,0.5
+bitoIsSecure,bidr.io,Marketing,1 year,0,365.0
+bito,bidr.io,Marketing,1 year,0,365.0
+WMF-Last-Access,.wikimedia.org,Analytics,session,0,0.0
+loginnotify_prevlogins,.wikimedia.org,Functional,180 days,0,180.0
+stopMobileRedirect,.wikimedia.org,Functional,30 days,0,30.0
+centralnotice_bucket,.wikimedia.org,Analytics,session,0,0.0
+GeoIP,.wikimedia.org,Analytics,session,0,0.0
+NetWorkProbeLimit,.wikimedia.org,Analytics,1 hour,0,0.041666666666666664
+auid,.acuityplatform.com,Marketing,1 year,0,365.0
+aum,.acuityplatform.com,Marketing,1 year,0,365.0
+ablyft_exps,,Analytics,1 year,0,365.0
+ablyft_queue,,Analytics,1 year,0,365.0
+ablyft_uvs,,Analytics,1 year,0,365.0
+ablyft_tracking_consent,,Analytics,1 year,0,365.0
+_d2id,.mercadolibre.com,Marketing,1 year,0,365.0
+edsid,.mercadolibre.com,Marketing,1 year,0,365.0
+ftid,.mercadolibre.com,Marketing,1 year,0,365.0
+aniC,.aniview.com,Marketing,20 Days,0,20.0
+version,track1.aniview.com,Marketing,Session,0,0.0
+mics_vid,.mediarithmics.com,Marketing,1 year,0,365.0
+mics_uaid,.mediarithmics.com,Marketing,1 year,0,365.0
+mics_lts, .mediarithmics.com,Marketing,1 year,0,365.0
+n360_thirtythreeacross,.nexx360.io,Marketing,3 months,0,90.0
+n360-thirtythreeacross,.nexx360.io,Marketing,3 months,0,90.0
+n360_appnexus,.nexx360.io,Marketing,3 months,0,90.0
+n360-appnexus,.nexx360.io,Marketing,3 months,0,90.0
+n360_bliink,.nexx360.io,Marketing,3 months,0,90.0
+n360-bliink,.nexx360.io,Marketing,3 months,0,90.0
+n360_amx,.nexx360.io,Marketing,3 months,0,90.0
+n360-amx,.nexx360.io,Marketing,3 months,0,90.0
+n360_adform,.nexx360.io,Marketing,3 months,0,90.0
+n360-adform,.nexx360.io,Marketing,3 months,0,90.0
+n360_adnuntius,.nexx360.io,Marketing,3 months,0,90.0
+n360-adnuntius,.nexx360.io,Marketing,3 months,0,90.0
+n360_adot,.nexx360.io,Marketing,3 months,0,90.0
+n360-adot,.nexx360.io,Marketing,3 months,0,90.0
+n360_adyoulike,.nexx360.io,Marketing,3 months,0,90.0
+n360-adyoulike,.nexx360.io,Marketing,3 months,0,90.0
+n360_connectad,.nexx360.io,Marketing,3 months,0,90.0
+n360-connectad,.nexx360.io,Marketing,3 months,0,90.0
+n360_conversant,.nexx360.io,Marketing,3 months,0,90.0
+n360-conversant,.nexx360.io,Marketing,3 months,0,90.0
+n360_cwire,.nexx360.io,Marketing,3 months,0,90.0
+n360-cwire,.nexx360.io,Marketing,3 months,0,90.0
+n360_firstid,.nexx360.io,Marketing,3 months,0,90.0
+n360-firstid,.nexx360.io,Marketing,3 months,0,90.0
+n360_freewheel,.nexx360.io,Marketing,3 months,0,90.0
+n360-freewheel,.nexx360.io,Marketing,3 months,0,90.0
+n360_fueldigitalmedia,.nexx360.io,Marketing,3 months,0,90.0
+n360-fueldigitalmedia,.nexx360.io,Marketing,3 months,0,90.0
+n360_fueldigitalix,.nexx360.io,Marketing,3 months,0,90.0
+n360-fueldigitalix,.nexx360.io,Marketing,3 months,0,90.0
+n360_fueldigital,.nexx360.io,Marketing,3 months,0,90.0
+n360-fueldigital,.nexx360.io,Marketing,3 months,0,90.0
+n360_gingerad,.nexx360.io,Marketing,3 months,0,90.0
+n360-gingerad,.nexx360.io,Marketing,3 months,0,90.0
+n360_goodad,.nexx360.io,Marketing,3 months,0,90.0
+n360-goodad,.nexx360.io,Marketing,3 months,0,90.0
+n360_gravity,.nexx360.io,Marketing,3 months,0,90.0
+n360-gravity,.nexx360.io,Marketing,3 months,0,90.0
+n360_groupm,.nexx360.io,Marketing,3 months,0,90.0
+n360-groupm,.nexx360.io,Marketing,3 months,0,90.0
+n360_improve,.nexx360.io,Marketing,3 months,0,90.0
+n360-improve,.nexx360.io,Marketing,3 months,0,90.0
+n360_ix,.nexx360.io,Marketing,3 months,0,90.0
+n360-ix,.nexx360.io,Marketing,3 months,0,90.0
+n360_medianet,.nexx360.io,Marketing,3 months,0,90.0
+n360-medianet,.nexx360.io,Marketing,3 months,0,90.0
+n360_moneytag,.nexx360.io,Marketing,3 months,0,90.0
+n360-moneytag,.nexx360.io,Marketing,3 months,0,90.0
+n360_nextmillennium,.nexx360.io,Marketing,3 months,0,90.0
+n360-nextmillennium,.nexx360.io,Marketing,3 months,0,90.0
+n360_onetag,.nexx360.io,Marketing,3 months,0,90.0
+n360-onetag,.nexx360.io,Marketing,3 months,0,90.0
+n360_openx,.nexx360.io,Marketing,3 months,0,90.0
+n360-openx,.nexx360.io,Marketing,3 months,0,90.0
+n360_outbrain,.nexx360.io,Marketing,3 months,0,90.0
+n360-outbrain,.nexx360.io,Marketing,3 months,0,90.0
+n360_plista,.nexx360.io,Marketing,3 months,0,90.0
+n360-plista,.nexx360.io,Marketing,3 months,0,90.0
+n360_pubmatic,.nexx360.io,Marketing,3 months,0,90.0
+n360-pubmatic,.nexx360.io,Marketing,3 months,0,90.0
+n360_pulsepoint,.nexx360.io,Marketing,3 months,0,90.0
+n360-pulsepoint,.nexx360.io,Marketing,3 months,0,90.0
+n360_quantum,.nexx360.io,Marketing,3 months,0,90.0
+n360-quantum,.nexx360.io,Marketing,3 months,0,90.0
+n360_richaudience,.nexx360.io,Marketing,3 months,0,90.0
+n360-richaudience,.nexx360.io,Marketing,3 months,0,90.0
+n360_rtbhouse,.nexx360.io,Marketing,3 months,0,90.0
+n360-rtbhouse,.nexx360.io,Marketing,3 months,0,90.0
+n360_rubicon,.nexx360.io,Marketing,3 months,0,90.0
+n360-rubicon,.nexx360.io,Marketing,3 months,0,90.0
+n360_sharethrough,.nexx360.io,Marketing,3 months,0,90.0
+n360-sharethrough,.nexx360.io,Marketing,3 months,0,90.0
+n360_smaato,.nexx360.io,Marketing,3 months,0,90.0
+n360-smaato,.nexx360.io,Marketing,3 months,0,90.0
+n360_smartadserver,.nexx360.io,Marketing,3 months,0,90.0
+n360-smartadserver,.nexx360.io,Marketing,3 months,0,90.0
+n360_smartyads,.nexx360.io,Marketing,3 months,0,90.0
+n360-smartyads,.nexx360.io,Marketing,3 months,0,90.0
+n360_smilewanted,.nexx360.io,Marketing,3 months,0,90.0
+n360-smilewanted,.nexx360.io,Marketing,3 months,0,90.0
+n360_staila,.nexx360.io,Marketing,3 months,0,90.0
+n360-staila,.nexx360.io,Marketing,3 months,0,90.0
+n360_tappx,.nexx360.io,Marketing,3 months,0,90.0
+n360-tappx,.nexx360.io,Marketing,3 months,0,90.0
+n360_mediagrid,.nexx360.io,Marketing,3 months,0,90.0
+n360-mediagrid,.nexx360.io,Marketing,3 months,0,90.0
+n360_ttd,.nexx360.io,Marketing,3 months,0,90.0
+n360-ttd,.nexx360.io,Marketing,3 months,0,90.0
+n360_traffective,.nexx360.io,Marketing,3 months,0,90.0
+n360-traffective,.nexx360.io,Marketing,3 months,0,90.0
+n360_triplelift,.nexx360.io,Marketing,3 months,0,90.0
+n360-triplelift,.nexx360.io,Marketing,3 months,0,90.0
+n360_yahoo,.nexx360.io,Marketing,3 months,0,90.0
+n360-yahoo,.nexx360.io,Marketing,3 months,0,90.0
+n360_vidoomy,.nexx360.io,Marketing,3 months,0,90.0
+n360-vidoomy,.nexx360.io,Marketing,3 months,0,90.0
+n360_yieldlab,.nexx360.io,Marketing,3 months,0,90.0
+n360-yieldlab,.nexx360.io,Marketing,3 months,0,90.0
+mv_tokens,exchange.mediavine.com,Marketing,14 days,0,14.0
+mv_tokens_invalidate-verizon-pushes,exchange.mediavine.com,Marketing,14 days,0,14.0
+am_tokens,exchange.mediavine.com,Marketing,14 days,0,14.0
+am_tokens_invalidate-verizon-pushes,exchange.mediavine.com,Marketing,14 days,0,14.0
+_bit,.bit.ly,Analytics,6 months,0,180.0
+ptrcriteo,ads.yieldmo.com,Marketing,1 Year,0,365.0
+ptrrhs,ads.yieldmo.com,Marketing,1 Year,0,365.0
+yieldmo_id,.yieldmo.com,Analytics,1 Year,0,365.0
+ptrrc,.ads.yieldmo.com,Marketing,10 months,0,300.0
+ptran,.ads.yieldmo.com,Marketing,1 Year,0,365.0
+ptrt,.ads.yieldmo.com,Marketing,1 Year,0,365.0
+ptrpp,.ads.yieldmo.com,Marketing,1 Year,0,365.0
+ptrpub,.ads.yieldmo.com,Marketing,1 Year,0,365.0
+ptrc,.ads.yieldmo.com,Marketing,1 Year,0,365.0
+ptrb,.ads.yieldmo.com,Marketing,1 Year,0,365.0
+ptropenx,.ads.yieldmo.com,Marketing,1 Year,0,365.0
+ptrbsw,.ads.yieldmo.com,Marketing,1 Year,0,365.0
+ptreps,.ads.yieldmo.com,Marketing,1 Year,0,365.0
+ptradtrt,.ads.yieldmo.com,Marketing,1 Year,0,365.0
+ssid,.springserve.com,Marketing,365 days,0,365.0
+sst,.springserve.com,Marketing,365 days,0,365.0
+dgzsdl08v4,.bounceexchange.com,Marketing,0 days,0,0.0
+bounceClientVisit,.bounceexchange.com,Marketing,Session,0,0.0
+_vfa,,Analytics,1 year,0,365.0
+_vfb,,Analytics,30 minutes,0,0.020833333333333336
+_vfz,,Analytics,6 minutes,0,0.004166666666666667
+_vf_rd_test,,Functional,1 second,1,1.1574074074074073e-05
+VfSess,.viafoura.co,Functional,30 days,0,30.0
+VfRefresh,.viafoura.co,Functional,1 year,0,365.0
+VfAccess,.viafoura.co,Functional,5 minutes,1,0.0034722222222222225
+vfThirdpartyCookiesEnabled,.viafoura.co,Functional,Session,0,0.0
+ttbprf,.t.tailtarget.com,Marketing,1 month,0,30.0
+ttc,.t.tailtarget.com,Marketing,1 day,0,1.0
+ttnprf,.t.tailtarget.com,Marketing,1 month,0,30.0
+n,.t.tailtarget.com,Marketing,1 month,0,30.0
+trk,.t.tailtarget.com,Marketing,1 month,0,30.0
+ttca,.t.tailtarget.com,Marketing,30 days,0,30.0
+ttgcm,.t.tailtarget.com,Marketing,14 days,0,14.0
+_ut,events.newsroom.bi,Analytics,30 days,1,30.0
+_lv,events.newsroom.bi,Analytics,180 days,1,180.0
+_nrbi,events.newsroom.bi,Analytics,180 days,0,180.0
+compass_sid,events.newsroom.bi,Analytics,Session,0,0.0
+compass_uid,events.newsroom.bi,Analytics,180 days,0,180.0
+___m_rec,events.newsroom.bi,Analytics,180 days,0,180.0
+GRV_BHV_UID,.groovinads.com,Marketing,45 days,1,45.0
+GRV_BHV_IDCC,.groovinads.com,Marketing,45 days,1,45.0
+GRV_BHV_SKU,.groovinads.com,Marketing,45 days,1,45.0
+GRV_BHV_IDCAT,.groovinads.com,Marketing,45 days,1,45.0
+GRV_BHV_DATE,.groovinads.com,Marketing,45 days,1,45.0
+GRV_IDU,.groovinads.com,Marketing,296 days,0,296.0
+NPA,.groovinads.com,Marketing,45 days,1,45.0
+GRV_BHV_BRND_,.groovinads.com,Marketing,45 days,1,45.0
+GRV_google,.groovinads.com,Marketing,45 days,0,45.0
+duid_update_time,.bidence.net,Marketing,2 years,0,730.0
+_ssp_update_time,.bidence.net,Marketing,2 years,1,730.0
+_dsp_uid,.bidence.net,Marketing,2 years,1,730.0
+connect.sid,.zendesk.com,Functional,Session,0,0.0
+_zendesk_cookie,,Functional,1 year,0,365.0
+zte2095,.zendesk.com,Functional,Session,0,0.0
+__zlcprivacy,.zendesk.com,Functional,1 year,0,365.0
+__zlcmid,.zendesk.com,Functional,1 year,0,365.0
+_answer_bot_service_session,.zendesk.com,Functional,Session,0,0.0
+ZD-zE_oauth,.zendesk.com,Functional,2 hours,0,0.08333333333333333
+_zendesk_session,,Functional,8 hours,0,0.3333333333333333
+zendesk_thirdparty_test,,Functional,8 hours,0,0.3333333333333333
+_zendesk_shared_session,,Functional,8 hours,0,0.3333333333333333
+_zendesk_authenticated,,Functional,Session,0,0.0
+_help_center_session,,Functional,Session,0,0.0
+help_center_data,,Functional,48 hours,0,2.0
+_zdshared_user_session_analytics,,Analytics,90 days,0,90.0
+_zendesk_nps_session,,Functional,Session,0,0.0
+ZD-settings,,Functional,forever,0,
+ZD-suid,,Analytics,20 minutes,0,0.01388888888888889
+ZD-buid,,Analytics,forever,0,
+ZD-store,,Functional,forever,0,
+ZD-widgetOpen,,Functional,forever,0,
+ZD-launcherLabelRemoved,,Functional,forever,0,
+_zdsession_talk_embeddables_service,,Functional,Session,0,0.0
+RT,www.tamgrt.com,Functional,399 days,0,399.0
+TADCID,www.tamgrt.com,Marketing,10 years,0,3650.0
+ServerPool,www.tamgrt.com,Marketing,Session,0,0.0
+TATravelInfo,,Analytics,2 years,0,730.0
+TAUnique,,Analytics,Session,0,0.0
+TAReturnTo,,Analytics,Session,0,0.0
+dt,udmserve.net,Marketing,1 year,0,365.0
+rtbh,udmserve.net,Marketing,1 year,0,365.0
+udmts,udmserve.net,Marketing,89 days,0,89.0
+api_token,.twitch.tv,Functional,3652 days,0,3652.0
+unique_id,.twitch.tv,Functional,3652 days,0,3652.0
+unique_id_durable,.twitch.tv,Functional,3652 days,0,3652.0
+session_unique_id,.twitch.tv,Functional,Session,0,0.0
+server_session_id,.twitch.tv,Functional,Session,0,0.0
+twitch.lohp.countryCode,.twitch.tv,Functional,3650 days,0,3650.0
+auth-token,.twitch.tv,Functional,Session,0,0.0
+enable-compact-scene-listing,.twitch.tv,Functional,3650 days,0,3650.0
+videoChat.notice_dismissed,.twitch.tv,Functional,3650 days,0,3650.0
+chat_rules_shown,.twitch.tv,Functional,3650 days,0,3650.0
+algoliasearch-client-js,.twitch.tv,Functional,3650 days,0,3650.0
+device_id,embed.twitch.tv,Functional,3650 days,0,3650.0
+referrer_url,.twitch.tv,Functional,3650 days,0,3650.0
+sentry_device_id,player.twitch.tv,Functional,3650 days,0,3650.0
+session_storage_last_visited_twitch_url,player.twitch.tv,Functional,3650 days,0,3650.0
+local_storage_app_session_id,player.twitch.tv,Functional,3650 days,0,3650.0
+_ceir,,Analytics,1 Year,0,365.0
+_CEFT,,Analytics,1 Year,0,365.0
+_cer.v,,Analytics,31 days,0,31.0
+_ce.s,,Analytics,1 year,0,365.0
+_ce.cch,,Analytics,1 second,0,1.1574074074074073e-05
+_ce.gtld,,Analytics,1 second,0,1.1574074074074073e-05
+ce_need_secure_cookie	,,Analytics,1 second,0,1.1574074074074073e-05
+ce_successful_csp_check,,Analytics,24 hours,0,1.0
+cebs,crazyegg.com,Analytics,Session,0,0.0
+cebsp_,crazyegg.com,Analytics,Session,0,0.0
+_ce.clock_event,,Analytics,1 Day,0,1.0
+_ce.clock_data,,Analytics,1 Day,0,1.0
+_ce.irv,,Analytics,Session,0,0.0
+ceft_variant_override,,Analytics,Session,0,0.0
+_crazyegg,,Marketing,Session,0,0.0
+ce_login,crazyegg.com,Functional,1 year,0,365.0
+ce_signup_flow,crazyegg.com,Functional,1 year,0,365.0
+ce_signup_partner,crazyegg.com,Marketing,1 year,0,365.0
+ceac,crazyegg.com,Functional,1 year,0,365.0
+cean,crazyegg.com,Functional,1 month,0,30.0
+cehc,crazyegg.com,Functional,Session,0,0.0
+celi,crazyegg.com,Functional,Session,0,0.0
+cean_assoc,crazyegg.com,Functional,1 month,0,30.0
+first_snapshot_url,crazyegg.com,Functional,1 year,0,365.0
+sharing_,crazyegg.com,Functional,30 minutes,1,0.020833333333333336
+ce_sid,crazyegg.com,Functional,Session,0,0.0
+cecu,crazyegg.com,Functional,Session,0,0.0
+TiPMix,api.lightboxcdn.com,Functional,0 day,0,0.0
+x-ms-routing-name,api.lightboxcdn.com,Functional,0 day,0,0.0
+_distillery,,Functional,1 Year,0,365.0
+muxData,,Functional,1 Year,0,365.0
+wistia-http2-push-disabled,,Functional,2 Weeks,0,14.0
+_simplex,,Functional,1 Year,0,365.0
+wistia,,Functional,Session,0,0.0
+wistia-video-progress-,,Functional,Session,1,0.0
+__uin_rh,go.sonobi.com,Marketing,364 Days,0,364.0
+__uir_rh,go.sonobi.com,Marketing,32 Days,0,32.0
+HAPLB3A,go.sonobi.com,Marketing,Session,0,0.0
+SSPR_*,.adkernel.com,Marketing,Session,0,0.0
+SSPZ,.adkernel.com,Marketing,Session,0,0.0
+DSP2F_*,.adkernel.com,Marketing,Session,0,0.0
+ADKUID,.adkernel.com,Marketing,30 Days,0,30.0
+SCM,.smaato.net,Marketing,3 weeks,0,21.0
+SCMaps,.smaato.net,Marketing,3 weeks,0,21.0
+SCMsovrn,.smaato.net,Marketing,3 weeks,0,21.0
+SCMinf,.smaato.net,Marketing,3 weeks,0,21.0
+SCMo,.smaato.net,Marketing,3 weeks,0,21.0
+SCMg,.smaato.net,Marketing,3 weeks,0,21.0
+SCM*,.smaato.net,Marketing,3 weeks,0,21.0
+UID_EXT_*,.undertone.com,Marketing,1 year,0,365.0
+UTID,.undertone.com,Marketing,1 year,0,365.0
+UTID_ENC,.undertone.com,Marketing,1 year,0,365.0
+DYID,dynamicyield.com,Functional,1 Year,0,365.0
+_dyid,,Functional,30 Days,0,30.0
+_dyid_server,,Functional,1 Year,0,365.0
+DYSES,dynamicyield.com,Functional,Session,0,0.0
+_dyjsession,,Functional,Session,0,0.0
+_dy_csc_ses,,Analytics,Session,0,0.0
+_dycmc,,Analytics,30 Days,0,30.0
+_dycnst,,Functional,30 Days,0,30.0
+_dy_lu_ses,,Functional,Session,0,0.0
+_dy_df_geo,,Analytics,30 Days,0,30.0
+_dy_geo,,Analytics,30 Days,0,30.0
+_dycst,,Analytics,30 Days,0,30.0
+_dy_ses_load_seq,,Functional,30 Days,0,30.0
+_dy_soct,,Functional,1 Year,0,365.0
+_dy_toffset,,Functional,30 Days,0,30.0
+dy_fs_page,,Functional,Session,0,0.0
+_dy_cs_storage_items,,Marketing,30 Days,0,30.0
+_dy_cs_cookie_items,,Marketing,30 Days,0,30.0
+ckid,.getblue.io,Marketing,1 Year,0,365.0
+hash,.getblue.io,Marketing,1 Year,0,365.0
+BLUEID,.getblue.io,Marketing,1 Year,0,365.0
+ig_did,instagram.com,Marketing,9 years,0,3285.0
+ig_cb,instagram.com,Marketing,9 years,0,3285.0
+ds_user_id,instagram.com,Marketing,3 months,0,90.0
+mid,instagram.com,Functional,9 years,0,3285.0
+fbm_,instagram.com,Marketing,1 year,1,365.0
+shbid,instagram.com,Marketing,1 year,0,365.0
+shbts,instagram.com,Marketing,1 year,0,365.0
+sessionid,instagram.com,Marketing,1 year,0,365.0
+_parsely_visitor,,Functional,13 months,0,390.0
+_parsely_tpa_blocked,,Functional,12 hours,0,0.5
+_parsely_slot_click,,Functional,Session,0,0.0
+_parsely_session,,Functional,30 minutes,0,0.020833333333333336
+test,,Functional,Session,0,0.0
+__editor_layout,codepen.io,Functional,29 days,0,29.0
+codepen_session,codepen.io,Functional,29 days,0,29.0
+codepen_signup_referrer,codepen.io,Functional,1 year,0,365.0
+codepen_signup_referrer_date,codepen.io,Functional,1 year,0,365.0
+rl_user_id,,Analytics,Session,0,0.0
+rl_trait,,Analytics,Session,0,0.0
+rl_anonymous_id,,Analytics,Session,0,0.0
+rl_group_id,,Analytics,Session,0,0.0
+rl_group_trait,,Analytics,Session,0,0.0
+rl_page_init_referrer,,Analytics,Session,0,0.0
+rl_page_init_referring_domain,,Analytics,Session,0,0.0
+test_rudder_cookie,,Analytics,Session,0,0.0
+rl_session,,Analytics,Session,0,0.0
+rl_auth_token,,Analytics,Session,0,0.0
+_biz_uid,,Analytics,1 year,0,365.0
+_biz_nA,,Analytics,1 year,0,365.0
+_biz_flagsA,,Analytics,1 year,0,365.0
+_biz_pendingA,,Analytics,1 year,0,365.0
+_biz_ABTestA,,Analytics,1 year,0,365.0
+_biz_su,,Analytics,1 year,0,365.0
+_biz_EventA,,Analytics,1 year,0,365.0
+g,creativecdn.com,Marketing,364 days,0,364.0
+obsessionid-,,Marketing,30 minutes,1,0.020833333333333336
+opout,,Marketing,1 year,0,365.0
+recs-,,Marketing,1 minute,1,0.0006944444444444445
+europe,,Marketing,1 hour,0,0.041666666666666664
+ref-,,Marketing,1 minute,0,0.0006944444444444445
+outbrain_dicbo_id,,Marketing,1 day,0,1.0
+unifiedPixel,,Marketing,Seesion,0,
+dicbo_id,,Marketing,1 day,0,1.0
+_cs_c,,Analytics,13 months,0,390.0
+_cs_cvars,,Analytics,Session,0,0.0
+_cs_id,,Analytics,13 months,0,390.0
+_cs_s,,Analytics,1 Year,0,365.0
+__CT_Data,,Analytics,1 Year,0,365.0
+_CT_RS_,,Analytics,1 Year,0,365.0
+WRUID,,Analytics,1 Year,0,365.0
+_cs_ex,,Analytics,30 days,0,30.0
+_cs_optout,,Analytics,13 months,0,390.0
+_cs_rl,,Analytics,1 year,0,365.0
+_cs_root-domain,,Analytics,Session,0,0.0
+WRIgnore,,Analytics,Session,0,0.0
+WRBlock,clicktale.net,Analytics,1 Year,0,365.0
+_cs_same_site,,Analytics,Immediately removed,0,
+_cs_debug,,Analytics,Session,0,0.0
+_hjasCachedUserAttributes,,Analytics,Session,0,0.0
+_hjUserAttrbutesHash,,Analytics,2 minutes,0,0.001388888888888889
+_hjUserAttributes,,Analytics,no expiration,0,
+_hp2_hld,,Analytics,Session,0,0.0
+_hp5_event_props.,,Analytics,13 months,1,390.0
+_hp5_meta.,,Analytics,13 months,1,390.0
+_cs_mk_aa,,Analytics,30 minutes,0,0.020833333333333336
+_cs_mk_ga,,Analytics,30 minutes,0,0.020833333333333336
+_cs_tld,,Analytics,Session,1,0.0
+app_manifest_token,,Functional,5 minutes,0,0.0034722222222222225
+color_mode,github.com,Functional,Session,0,0.0
+_device_id,github.com,Functional,1 Year,0,365.0
+dotcom_user,github.com,Functional,1 Year,0,365.0
+enterprise_trial_redirect_to,,Functional,5 minutes,0,0.0034722222222222225
+fileTreeExpanded,,Functional,30 days,0,30.0
+ghcc,github.com,Functional,180 days,0,180.0
+_gh_ent,github.com,Functional,2 Weeks,0,14.0
+_gh_sess,github.com,Functional,Session,0,0.0
+gist_user_session,,Functional,2 Weeks,0,14.0
+has_recent_activity,,Functional,1 Hour,0,0.041666666666666664
+__Host-gist_user_session_same_site,,Functional,2 Weeks,0,14.0
+__Host-user_session_same_site,,Functional,2 Weeks,0,14.0
+marketplace_repository_ids,,Functional,1 Hour,0,0.041666666666666664
+marketplace_suggested_target_id,,Functional,1 Hour,0,0.041666666666666664
+_octo,github.com,Analytics,1 Year,0,365.0
+org_transform_notice,github.com,Functional,1 hour,0,0.041666666666666664
+private_mode_user_session,github.com,Functional,2 Weeks,0,14.0
+saml_return_to,github.com,Functional,Session,0,0.0
+saml_return_to_legacy,github.com,Functional,Session,0,0.0
+show_cookie_banner,github.com,Functional,Session,0,0.0
+tz,github.com,Functional,Session,0,0.0
+user_session,github.com,Functional,2 Weeks,0,14.0
+AMP_,cdn.amplitude.com,Analytics,1 year,1,365.0
+AMP_MKTG_,cdn.amplitude.com,Analytics,1 year,1,365.0
+AMP_TEST,cdn.amplitude.com,Analytics,1 year,0,365.0
+AMP_TLDTEST,cdn.amplitude.com,Analytics,Session,0,0.0
+amplitude_cookie_test,.amplitude.com,Analytics,Session,0,0.0
+amplitude_id_,.amplitude.com,Analytics,Session,1,0.0
+amplitude_test,.amplitude.com.,Analytics,Session,1,0.0
+_conv_r,,Functional,Session,0,0.0
+_conv_s,,Functional,1 day,0,1.0
+_conv_v,,Functional,6 months,0,180.0
+QSI_HistorySession,,Analytics,Session,0,0.0
+QSI_OptInIDsAndWindowNames,,Analytics,Session,0,0.0
+QSI_OptInIDsAndTargetOrigins,,Analytics,Session,0,0.0
+SiteReferrer,,Analytics,Session,0,0.0
+PageReferrer,,Analytics,Session,0,0.0
+SearchTerm,,Analytics,Session,0,0.0
+FocusTime,,Analytics,Session,0,0.0
+BlurTime,,Analytics,Session,0,0.0
+ActionSetHistory,,Analytics,Session,0,0.0
+SISessID,,Analytics,Session,0,0.0
+CPSessID,,Analytics,Session,0,0.0
+QSI_ReplaySession_Info_,,Analytics,Session,1,0.0
+QSI_TestSessions_,,Analytics,Session,1,0.0
+QSI_SI_,,Analytics,30 days,1,30.0
+QSI_S_,,Functional,7 days,1,7.0
+QST,,Functional,6 months,0,180.0
+QSIPopUnder_PopUnderTarget_SI_,,Functional,Session,1,0.0
+QSI_CT,,Functional,Session,0,0.0
+QSI_DATA,,Functional,Session,0,0.0
+QSI_ReplaySession_Throttled_,,Functional,Session,1,0.0
+QSI_ReplaySession_SampledOut_,,Functional,Session,1,0.0
+Site History,,Functional,Session,0,0.0
+c-referrer,,Analytics,Session,0,0.0
+c-signup,,Analytics,Session,0,0.0
+c-plan,,Analytics,Session,0,0.0
+cognito.services.a,,Analytics,Session,0,0.0
+cognito.organization,,Analytics,Session,0,0.0
+rdtrk,.rdstation.com.br,Marketing,1 Year,0,365.0
+_rdtrk,.rdstation.com.br,Marketing,1 Year,0,365.0
+_rd_experiment_version,.rdstation.com.br,Marketing,1 Year,0,365.0
+_form_fields,,Functional,3 months,0,90.0
+_rdlps_pp,.rdstation.com.br,Marketing,6 months,0,180.0
+_rd_wa_first_session,,Marketing,30 minutes,1,0.020833333333333336
+_sp_wa_first_session,,Marketing,30 minutes,1,0.020833333333333336
+_rd_wa_id,,Marketing,30 minutes,1,0.020833333333333336
+_sp_wa_id,,Marketing,30 minutes,1,0.020833333333333336
+_rd_wa_ses_id,,Marketing,30 minutes,1,0.020833333333333336
+_sp_wa_ses_id,,Marketing,30 minutes,1,0.020833333333333336
+_sp_root_domain_test_,,Marketing,Session,0,0.0
+NEXT_LOCALE,,Functional,Session,0,0.0
+dtCookie,,Analytics,Session,1,0.0
+dtLatC,,Analytics,Session,1,0.0
+dtPC,,Analytics,Session,1,0.0
+dtSa,,Analytics,Session,0,0.0
+dtValidationCookie,,Analytics,Session,0,0.0
+dtDisabled,,Analytics,Session,0,0.0
+rxVisitor,,Analytics,Session,1,0.0
+rxvt,,Analytics,Session,0,0.0
+b925d32c,,Functional,Session,0,0.0
+ssoCSRFCookie,,Functional,Session,0,0.0
+p23mn32t,,Functional,5 Years,0,1825.0
+l34kn6no,,Functional,Session,0,0.0
+iu2g34bw,,Functional,Session,0,0.0
+a69k21bb,,Functional,Session,0,0.0
+cgq80xhu,,Functional,Session,0,0.0
+72ddbc27,,Functional,3 months,0,90.0
+kj76fg4h,,Functional,5 minutes,0,0.0034722222222222225
+tc_cj_v2,.commander1.com,Marketing,1 year,0,365.0
+tc_cj_v2_cmp.,.commander1.com,Marketing,1 year,0,365.0
+tc_cj_v2_med,.commander1.com,Marketing,1 year,0,365.0
+tc_test_cookie,,Functional,1 year,0,365.0
+TCIPD,,Functional,1 year,0,365.0
+TC_PRIVACY,,Functional,396 days,0,396.0
+TC_PRIVACY_CENTER,,Functional,396 days,0,396.0
+TC_OUTPUT,,Functional,396 days,0,396.0
+TC_OUTPUT_categories,,Functional,396 days,0,396.0
+CAID,,Marketing,1 year,0,365.0
+TCID,.commander1.com​,Marketing,1 year,0,365.0
+WID,.commander1.com,Marketing,Session,0,0.0
+tc_sample_,,Functional,Session,0,0.0
+TMS,.commander1.com​,Marketing,Session,0,0.0
+TC_CHECK_COOKIES_SUPPORT,,Functional,Session,0,0.0
+TCSESSION,.commander1.com,Marketing,Session,0,0.0
+TCREDIRECT,.commander1.com,Marketing,Session,0,0.0
+TCLANDINGURL,.commander1.com,Marketing,Session,0,0.0
+TCAUDIENCE,,Analytics,1 year,0,365.0
+_TCCookieSync,,Analytics,1 year,0,365.0
+DLBCTLYOXA,,Functional,Session,0,0.0
+FDLBFIRSTAPI,,Functional,Session,0,0.0
+FDLBFIRSTDATA,,Functional,Session,0,0.0
+FDLBFIRSTCAMPAIGN,,Functional,Session,0,0.0
+FDLBFIRSTCAMPAIGNEF,,Functional,Session,0,0.0
+FDLBCAMPAIGNCDOM,,Functional,Session,0,0.0
+FDLBFIRSTTMS,,Functional,Session,0,0.0
+FDLBFIRSTCMP,,Functional,Session,0,0.0
+FDLBFIRST,,Functional,Session,0,0.0
+FDLBCTLY,,Functional,Session,0,0.0
+FDLBFIRSTEVENTS,,Functional,Session,0,0.0
+tc_caids,,Functional,396 days,0,396.0
+tc_cj_ss,,Functional,396 days,0,396.0
+tc_ss,,Functional,396 days,1,396.0
+TCREDIRECT_DEDUP,,Marketing,session,0,0.0
+pxid,,Functional,89 Days,0,89.0
+permutive-id,,Functional,1095 Days,0,1095.0
+cs,.gumgum.com,Marketing,1 year,0,365.0
+vst,.gumgum.com,Marketing,1 year,0,365.0
+_u,.bing.com (3rd party) or .microsoft.com (3rd party),Marketing,13 months,0,390.0
+tf_respondent_cc,.typeform.com,Functional,6 months,0,180.0
+attribution_user_id,.typeform.com,Marketing,1 year,0,365.0
+_hp2_id,,Analytics,14 months,0,420.0
+_hp2_ses_props,,Analytics,14 months,0,420.0
+pi_opt_in,,Analytics,1 year,0,365.0
+Hm_lpvt_,,Analytics,session,0,0.0
+Hm_lvt_,,Analytics,1 year,0,365.0
+HMACCOUNT,,Analytics,1 year,0,365.0
+_gtmeec,,Marketing,3 months,0,90.0
+logglytrackings­ession,,Functional,session,0,0.0
+privacypillar-google-consent,,Functional,1 year,0,365.0
+privacypillar-cookie-consent,,Functional,1 year,0,365.0
+__exponea_etc__,,Marketing,3 years,0,1095.0
+__exponea_time2__,,Marketing,1 day,0,1.0
+_rp_uid,,Functional,30 days,0,30.0
+aw_popup_viewed_page,,Functional,session,0,0.0
+__Secure-next-auth.callback-url,,Functional,session,0,0.0
+__Host-next-auth.csrf-token,,Functional,session,0,0.0
+authjs.,,Functional,Session to 30 days,1,0.0
+__Secure-authjs.session-token,,Functional,30 days,0,30.0
+__Secure-authjs.callback-url,,Functional,session,0,0.0
+__Host-authjs.csrf-token,,Functional,session,0,0.0
+cookies-analytics,,Functional,1 year,0,365.0
+cookies-functional,,Functional,1 year,0,365.0
+cookies-marketing,,Functional,1 year,0,365.0
+cookies-preferences,,Functional,1 year,0,365.0
+lantern,,Marketing,Awin,0,
+AwinChannelCookie,,Marketing,Awin,0,
+wp_lang,,Functional,Session,0,0.0
+remember_user_token,,Functional,2 weeks,0,14.0
+__next_,,Functional,Varies,1,
+crisp-client/,,Functional,6 months,1,180.0
+drift_,,Functional,2 years,1,730.0
+tawk_,,Functional,6 months,1,180.0
+lc_,,Functional,3 years,1,1095.0
+plausible_,,Analytics,Varies,1,
+_fathom,,Analytics,Varies,1,
+umami.,,Analytics,Varies,1,
+_vercel_,,Functional,Varies,1,
+__kmp,,Analytics,30 days,0,30.0
+__kmp_dnt,,Functional,10 years,0,3650.0
+stat_track_off,,Functional,2 years,0,730.0
+wisepops_session,,Marketing,session,0,0.0
+wisepops_visitor,,Marketing,750 days,0,750.0
+wisepops_noshow,,Functional,2 years,0,730.0
+wisepops_props,,Functional,2 years,0,730.0
+wisepops_visits,,Functional,2 years,0,730.0
+wisepops_tld,,Functional,session,0,0.0
+wisepops,,Marketing,2 years,0,730.0
+hazelchat-chat:,app.hazelchat.co,Functional,Session (at most 24 hours),1,0.0
+hazelchat-forget,,Functional,Session,0,0.0
+hazelchat-visited,,Functional,Session,0,0.0
+hazelchat-opener-shown,,Functional,Session,0,0.0
+privatus_optout,,Functional,Until the visitor opts back in,0,
+co_consent,,Functional,12 months,0,360.0
+pbid,,Marketing,180 days (set in the plugin settings),0,180.0
+pysTrafficSource,,Marketing,7 days (set in the plugin settings),0,7.0
+pys_landing_page,,Marketing,7 days (set in the plugin settings),0,7.0
+last_pysTrafficSource,,Marketing,7 days (set in the plugin settings),0,7.0
+last_pys_landing_page,,Marketing,7 days (set in the plugin settings),0,7.0
+pys_first_visit,,Analytics,7 days (set in the plugin settings),0,7.0
+pys_start_session,,Analytics,session,0,0.0
+pys_session_limit,,Analytics,60 minutes (set in the plugin settings),0,0.04166666666666667
+nn_vid,,Marketing,13 months,0,390.0
+nn_consent,,Functional,30 days,0,30.0
+nn_ck,,Marketing,Persistent,0,
+a7s_vid,,Analytics,Persistent (until cleared by the user),0,
+a7s_ignore,,Functional,Until cleared by the user,0,
