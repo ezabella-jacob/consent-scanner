@@ -9,3 +9,4 @@ scan_before.json
 open-cookie-database.csv
 dataset.csv
 model.joblib
+label_key.csv
